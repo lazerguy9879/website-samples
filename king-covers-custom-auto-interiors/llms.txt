@@ -14,10 +14,17 @@ This is a sample website design, not the official website of King Covers Custom 
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a color)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Custom seat covers: Covers cut for your seats in the material, color and stitching you choose.
+- Headliners: Sagging roof fabric taken down and replaced.
+- Door panels: Worn or loose door panels recovered to match the rest of the cabin.
+- Full interiors: Seats, doors, headliner and carpet planned as one design.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 835-8244. Say what you need and where, and ask for a price.
 ### How is King Covers Custom Auto Interiors rated?
 
 4.5 out of 5 on Google, from 26 reviews, as of December 2026.
+
+### Is it worth recovering an old piece?
+
+Often, if the frame is solid. Lift one corner. If it creaks or twists, mention that when you call.
+
+### How much fabric will I need?
+
+It depends on the piece and the pattern. Send the width, height and depth to get an estimate.

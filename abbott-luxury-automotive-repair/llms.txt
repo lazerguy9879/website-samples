@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Abbott Luxury Autom
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (What’s due)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Diagnostics: Codes read and tested to find the cause, before any parts are bought.
+- Scheduled service: The checks and fluids your car’s maker sets out for its age and mileage.
+- Brakes and suspension: Pads, rotors, shocks and bushings checked for a smooth, quiet ride.
+- Engine repair: Misfires, leaks, noises and loss of power tracked down and fixed.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 806-5588. Say what you need and where, and ask for a price.
 ### How is Abbott Luxury Automotive Repair rated?
 
 4.8 out of 5 on Google, from 189 reviews, as of December 2026.
+
+### Is it safe to drive with the check engine light on?
+
+If it’s steady and the car drives normally, book it in soon. If it’s flashing, stop driving and call.
+
+### What should I have ready when I call?
+
+The year, make, model and mileage, and what you noticed first.

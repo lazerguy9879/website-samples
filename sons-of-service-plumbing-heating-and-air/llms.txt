@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Sons of Service Plu
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Quick check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Plumbing: Leaks, clogs, taps and toilets, from a slow drip to a burst line.
+- Heating: Furnaces and heat pumps that won’t start, won’t stop or don’t keep up.
+- Air conditioning: Units that blow warm, freeze up or run all day.
+- Water heaters: No hot water, not enough of it, or a tank that’s started to leak.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 724-9888. Say what you need and where, and ask for a price.
 ### How is Sons of Service Plumbing Heating & Air rated?
 
 5.0 out of 5 on Google, from 85 reviews, as of December 2026.
+
+### How do I shut off the water?
+
+Find the main valve, often near the street, the water heater or where the pipe enters the house. Turn it clockwise.
+
+### Are drain chemicals safe to use?
+
+They can harm older pipes and burn skin. If you have used one, say so before anyone opens the drain.

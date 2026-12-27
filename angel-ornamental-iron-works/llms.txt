@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Angel Ornamental Ir
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Design a gate)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Gates: Walk gates and drive gates built to swing true and latch properly.
+- Railings: Railings for steps, porches and balconies, measured to fit.
+- Iron fences: Iron panels and posts sized to the ground and the property line.
+- Custom pieces: One-off ironwork, made from your sketch, photo or idea.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 584-8726. Say what you need and where, and ask for a price.
 ### How is Angel Ornamental Iron Works rated?
 
 4.8 out of 5 on Google, from 20 reviews, as of December 2026.
+
+### Do I need to know my property line?
+
+Yes. Check your survey before posts go in, and talk to your neighbor early.
+
+### Should I call before digging?
+
+Yes. Call 811 a few days ahead. They mark buried lines for free.

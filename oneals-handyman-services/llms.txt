@@ -14,10 +14,17 @@ This is a sample website design, not the official website of O’Neal’s Handym
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Make your list)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Doors and locks: Doors that stick, latches that miss and locks that need changing.
+- Drywall and paint: Holes patched, sanded and painted so the wall looks whole again.
+- Fixtures and shelves: Shelves, lights, blinds and TVs put up level and secure.
+- General repairs: The odd jobs that never seem big enough to call about.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 500-6985. Say what you need and where, and ask for a price.
 ### How is O’Neal’s Handyman Services rated?
 
 4.7 out of 5 on Google, from 13 reviews, as of December 2026.
+
+### Can I save up several small jobs?
+
+Yes, and it usually makes sense. One visit for five jobs beats five visits.
+
+### What helps before the visit?
+
+Photos, rough sizes and any parts you already have.

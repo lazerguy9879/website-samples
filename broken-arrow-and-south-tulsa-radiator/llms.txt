@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Broken Arrow & Sout
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Running hot?)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Radiator repair: Leaking, clogged or damaged radiators repaired or replaced.
+- Coolant leaks: The system is put under pressure to show exactly where coolant escapes.
+- Hoses and thermostats: Soft hoses, tired clamps and stuck thermostats swapped before they strand you.
+- Overheating checks: Fan, pump, thermostat and coolant flow tested to find why it runs hot.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 258-0921. Say what you need and where, and ask for a price.
 ### How is Broken Arrow & South Tulsa Radiator rated?
 
 4.6 out of 5 on Google, from 105 reviews, as of December 2026.
+
+### Is it safe to drive with the check engine light on?
+
+If it’s steady and the car drives normally, book it in soon. If it’s flashing, stop driving and call.
+
+### What should I have ready when I call?
+
+The year, make, model and mileage, and what you noticed first.

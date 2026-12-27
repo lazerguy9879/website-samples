@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Fence Connections. 
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Fence planner)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- New fences: Posts set, rails run and pickets lined up along your property line.
+- Gates: Walk gates and drive gates built to swing true and latch properly.
+- Repairs: Leaning posts, broken pickets and dragging gates put right.
+- Railings: Railings for steps, porches and balconies, measured to fit.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 978-9584. Say what you need and where, and ask for a price.
 ### How is Fence Connections rated?
 
 5.0 out of 5 on Google, from 10 reviews, as of December 2026.
+
+### Do I need to know my property line?
+
+Yes. Check your survey before posts go in, and talk to your neighbor early.
+
+### Should I call before digging?
+
+Yes. Call 811 a few days ahead. They mark buried lines for free.

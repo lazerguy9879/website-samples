@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Abstract Plumbing a
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Drain check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Leaks and repairs: Dripping taps, running toilets and wet patches traced and fixed.
+- Drain clearing: Slow sinks, tubs and main lines cleared so water moves again.
+- Water heaters: No hot water, not enough of it, or a tank that’s started to leak.
+- Fixtures and fittings: New taps, toilets, sinks and shower heads fitted and tested.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 291-3159. Say what you need and where, and ask for a price.
 ### How is Abstract Plumbing and Drain Solutions rated?
 
 5.0 out of 5 on Google, from 35 reviews, as of December 2026.
+
+### How do I shut off the water?
+
+Find the main valve, often near the street, the water heater or where the pipe enters the house. Turn it clockwise.
+
+### Are drain chemicals safe to use?
+
+They can harm older pipes and burn skin. If you have used one, say so before anyone opens the drain.

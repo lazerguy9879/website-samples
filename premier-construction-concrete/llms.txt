@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Premier Constructio
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Concrete calculator)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Driveways: Old surface out, base packed, forms set and new concrete poured and finished.
+- Patios: A level place to sit outside, sloped just enough to shed rain.
+- Foundations and slabs: Slabs for sheds, garages and buildings, formed and reinforced for the load.
+- Tear-out and replace: Cracked or sunken concrete broken up, hauled off and poured again.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 231-0564. Say what you need and where, and ask for a price.
 ### How is Premier Construction Concrete rated?
 
 4.6 out of 5 on Google, from 45 reviews, as of December 2026.
+
+### How soon can I drive on new concrete?
+
+A week is a common guide for cars. Heavy trucks should wait about a month.
+
+### Why does concrete crack?
+
+It shrinks as it dries. Joints are cut so that cracks form in straight lines, out of sight.

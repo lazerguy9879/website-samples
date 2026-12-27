@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Bubbled Up Car Wash
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Scrub it)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Exterior wash: Paint, wheels, glass and door edges washed and dried by hand.
+- Interior deep clean: Seats, carpets, vents and all the corners a quick vacuum misses.
+- Polish and protect: Light swirls worked out of the paint, then a protective layer on top.
+- Full detail: Inside and out in one visit, from wheels to headliner.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 453-6363. Say what you need and where, and ask for a price.
 ### How is Bubbled Up Car Wash & Detailing rated?
 
 4.9 out of 5 on Google, from 51 reviews, as of December 2026.
+
+### How often should a car be detailed?
+
+Twice a year keeps most cars in good shape. Dark paint, pets and street parking all call for more.
+
+### Should I empty the car first?
+
+Yes, if you can. Clear the trunk, door pockets and seats so every part can be cleaned.

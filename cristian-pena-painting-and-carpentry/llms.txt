@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Cristian Peña Pain
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Paint calculator)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Interior painting: Walls, ceilings and closets, with floors and furniture covered first.
+- Exterior painting: Siding, trim and shutters scraped, primed and painted to face the weather.
+- Trim carpentry: Baseboards, crown and door casing measured, cut and fitted.
+- Wood repairs: Soft or split wood on sills, siding and doors cut out and replaced.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 954-3790. Say what you need and where, and ask for a price.
 ### How is Cristian Peña Painting and Carpentry rated?
 
 5.0 out of 5 on Google, from 16 reviews, as of December 2026.
+
+### How long before I can use the room?
+
+Most wall paint is dry to touch in a few hours. Give it a couple of weeks before scrubbing it.
+
+### Should I buy the paint myself?
+
+Ask before you buy. The painter can work out how much you need and which finish suits the room.

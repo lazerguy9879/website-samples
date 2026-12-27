@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Terra Mows Outdoor 
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Mow it)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Weekly mowing: The lawn cut on a regular schedule through the growing season, with clippings tidied up.
+- Edging and trimming: Clean lines along walks, beds and fences, where the mower can’t reach.
+- Beds and mulch: Beds weeded, edged and topped with fresh mulch to hold water and slow new weeds.
+- Seasonal clean-ups: Leaves, sticks and dead growth cleared so the yard starts the season fresh.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 888-4669. Say what you need and where, and ask for a price.
 ### How is Terra Mows Outdoor Services rated?
 
 4.9 out of 5 on Google, from 8 reviews, as of December 2026.
+
+### How short should grass be cut?
+
+Take off no more than a third of the height at a time. Cutting lower than that stresses the roots.
+
+### When is the best time to water?
+
+Early morning. The water soaks in before the heat, and the grass dries during the day.

@@ -14,10 +14,17 @@ This is a sample website design, not the official website of RG Tree Service. Th
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Tree check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Trimming and pruning: Dead, crossing and low limbs taken out so the tree is safer and lets in light.
+- Tree removal: Dead, leaning or badly placed trees taken down in sections and cleared.
+- Storm clean-up: Broken limbs and fallen trees cut up and cleared after wind or ice.
+- Stump work: What’s left after a tree comes down, ground below the grass or taken out.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 430-5345. Say what you need and where, and ask for a price.
 ### How is RG Tree Service rated?
 
 5.0 out of 5 on Google, from 9 reviews, as of December 2026.
+
+### When should trees be pruned?
+
+Late winter suits many trees. Oaks in Oklahoma are best left alone from spring to early summer, to lower the risk of oak wilt.
+
+### A limb is on a power line. What should I do?
+
+Stay well away and call the power company first. Tree work near live lines is not a job for a homeowner.

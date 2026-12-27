@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Fix It Right Mobile
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Symptom check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Brakes: Pads, rotors, calipers and fluid checked, with worn parts replaced.
+- Diagnostics: Codes read and tested to find the cause, before any parts are bought.
+- Engine repair: Misfires, leaks, noises and loss of power tracked down and fixed.
+- Routine maintenance: Oil, filters, fluids, belts and plugs, done by the mileage.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (539) 345-1558. Say what you need and where, and ask for a price.
 ### How is Fix It Right Mobile Mechanics rated?
 
 4.9 out of 5 on Google, from 194 reviews, as of December 2026.
+
+### Is it safe to drive with the check engine light on?
+
+If it’s steady and the car drives normally, book it in soon. If it’s flashing, stop driving and call.
+
+### What should I have ready when I call?
+
+The year, make, model and mileage, and what you noticed first.

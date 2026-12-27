@@ -14,10 +14,17 @@ This is a sample website design, not the official website of Oklahoma Pressure W
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Rinse it)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Roof cleaning: Clears the dark streaks and moss that hold water against shingles. Roofs call for low pressure.
+- Siding: Dust, pollen and red dirt rinsed off vinyl, brick, wood or metal siding.
+- Concrete and gutters: Flat concrete and the gutters above it, cleaned in one visit.
+- Boats and RVs: Road film, bugs and water lines washed off boats, trailers and motorhomes.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 268-9266. Say what you need and where, and ask for a price.
 ### How is Oklahoma Pressure Washing rated?
 
 5.0 out of 5 on Google, from 56 reviews, as of December 2026.
+
+### How often should a driveway be washed?
+
+Once a year suits most driveways. Shaded concrete grows algae faster and may need it sooner.
+
+### Can high pressure harm a surface?
+
+Yes. Shingles, wood and older mortar can be damaged, so they need low pressure and the right cleaner.

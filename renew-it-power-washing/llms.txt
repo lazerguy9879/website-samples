@@ -14,10 +14,17 @@ This is a sample website design, not the official website of ReNew-it Power Wash
 
 ## Pages
 
-- [Services](index.html#services): What the business does
-- [Reviews](index.html#reviews): Google rating and a link to the reviews
-- [Common questions](index.html#questions): Location, quotes and rating
-- [Quote](index.html#quote): Phone number and quote request form
+- [Home](index.html): Overview, Google rating and an interactive guide (Roof wash)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- House washing: Siding, trim and porches rinsed of dust, pollen and mildew. Low pressure suits most siding.
+- Roof cleaning: Clears the dark streaks and moss that hold water against shingles. Roofs call for low pressure.
+- Driveways and sidewalks: Tire marks, algae and ground-in dirt lifted from concrete, brick and pavers.
+- Patios and pool decks: Slippery green growth and food stains cleaned off the places you walk barefoot.
 
 ## Questions and answers
 
@@ -36,3 +43,11 @@ Call (918) 809-2581. Say what you need and where, and ask for a price.
 ### How is ReNew-it Power Washing rated?
 
 5.0 out of 5 on Google, from 92 reviews, as of December 2026.
+
+### How often should a driveway be washed?
+
+Once a year suits most driveways. Shaded concrete grows algae faster and may need it sooner.
+
+### Can high pressure harm a surface?
+
+Yes. Shingles, wood and older mortar can be damaged, so they need low pressure and the right cleaner.
