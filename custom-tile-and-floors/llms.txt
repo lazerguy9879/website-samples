@@ -1,0 +1,53 @@
+# Custom Tile & Floors
+
+> Tile and flooring contractor in Tulsa, Oklahoma. Phone (918) 804-2588. Rated 5.0 out of 5 on Google from 15 reviews (December 2026).
+
+This is a sample website design, not the official website of Custom Tile & Floors. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Custom Tile & Floors
+- Type: Tile and flooring contractor
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 804-2588
+- Services: Tile floors; Showers and tubs; Backsplashes; Grout and tile repair
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a tile)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Tile floors: A flat base, a planned layout and even joints from wall to wall.
+- Showers and tubs: Waterproofing first, then tile, grout and sealed corners.
+- Backsplashes: Tile between counter and cabinets, cut neatly around outlets.
+- Grout and tile repair: Cracked tiles replaced and tired grout renewed.
+
+## Questions and answers
+
+### What does Custom Tile & Floors do?
+
+Custom Tile & Floors is a tile and flooring contractor in Tulsa, Oklahoma. Services: tile floors; showers and tubs; backsplashes; grout and tile repair.
+
+### Where is Custom Tile & Floors?
+
+Custom Tile & Floors serves Tulsa, Oklahoma and nearby. Call (918) 804-2588 to ask about your address.
+
+### How do I get a quote from Custom Tile & Floors?
+
+Call (918) 804-2588. Say what you need and where, and ask for a price.
+
+### How is Custom Tile & Floors rated?
+
+5.0 out of 5 on Google, from 15 reviews, as of December 2026.
+
+### Does grout need sealing?
+
+Most cement grout does. Drop some water on it. If it soaks in and darkens, it’s time to seal.
+
+### How many extra tiles should I buy?
+
+Around 10% more, and keep a few for later. Colors change between batches.

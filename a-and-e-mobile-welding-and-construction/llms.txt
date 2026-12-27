@@ -1,0 +1,53 @@
+# A&E Mobile Welding & Construction
+
+> Mobile welding company in Catoosa, Oklahoma. Phone (580) 280-6362. Rated 5.0 out of 5 on Google from 27 reviews (December 2026).
+
+This is a sample website design, not the official website of A&E Mobile Welding & Construction. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: A&E Mobile Welding & Construction
+- Type: Mobile welding company
+- Area: Catoosa, Oklahoma and nearby
+- Phone: (580) 280-6362
+- Services: On-site welding; Pipe fence; Structural steel; Equipment repair
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Job planner)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- On-site welding: A welder and power brought to the thing that can’t be moved.
+- Pipe fence: Pipe and rail fence for pasture, arenas and long drives.
+- Structural steel: Beams, posts and frames cut, fitted and welded in place.
+- Equipment repair: Buckets, booms, hitches and frames on farm and job site machines.
+
+## Questions and answers
+
+### What does A&E Mobile Welding & Construction do?
+
+A&E Mobile Welding & Construction is a mobile welding company in Catoosa, Oklahoma. Services: on-site welding; pipe fence; structural steel; equipment repair.
+
+### Where is A&E Mobile Welding & Construction?
+
+A&E Mobile Welding & Construction serves Catoosa, Oklahoma and nearby. Call (580) 280-6362 to ask about your address.
+
+### How do I get a quote from A&E Mobile Welding & Construction?
+
+Call (580) 280-6362. Say what you need and where, and ask for a price.
+
+### How is A&E Mobile Welding & Construction rated?
+
+5.0 out of 5 on Google, from 27 reviews, as of December 2026.
+
+### Can cracked metal be welded?
+
+Often, yes. It depends on the metal and why it cracked. Clean photos from two sides help.
+
+### How can I tell steel from aluminum?
+
+Try a magnet. It grabs plain steel. It won’t stick to aluminum, or to many stainless steels.

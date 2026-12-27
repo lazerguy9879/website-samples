@@ -1,0 +1,53 @@
+# Doggie Day Spa and Resort
+
+> Dog grooming and boarding business in Broken Arrow, Oklahoma. Phone (918) 955-5776. Rated 4.7 out of 5 on Google from 61 reviews (December 2026).
+
+This is a sample website design, not the official website of Doggie Day Spa and Resort. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Doggie Day Spa and Resort
+- Type: Dog grooming and boarding business
+- Address: 18505 E 131st St S, Broken Arrow, OK
+- Phone: (918) 955-5776
+- Services: Spa baths; Full groom; Dog stays; De-shedding
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Pop the bubbles)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Spa baths: A long warm wash, a proper rinse and a full dry.
+- Full groom: Bath, dry, haircut, nails and ears in one visit.
+- Dog stays: Somewhere comfortable to stay while you travel or work late.
+- De-shedding: Loose undercoat worked out before it ends up on your sofa.
+
+## Questions and answers
+
+### What does Doggie Day Spa and Resort do?
+
+Doggie Day Spa and Resort is a dog grooming and boarding business in Broken Arrow, Oklahoma. Services: spa baths; full groom; dog stays; de-shedding.
+
+### Where is Doggie Day Spa and Resort?
+
+18505 E 131st St S, Broken Arrow, OK.
+
+### How do I get a quote from Doggie Day Spa and Resort?
+
+Call (918) 955-5776. Say what you need and where, and ask for a price.
+
+### How is Doggie Day Spa and Resort rated?
+
+4.7 out of 5 on Google, from 61 reviews, as of December 2026.
+
+### My dog hates baths. What helps?
+
+Warm water, a mat to stand on and a calm voice. Tell the groomer, so extra time can be set aside.
+
+### What should I pack for a stay?
+
+Their own food, any medicine, a contact for your vet and something that smells of home.

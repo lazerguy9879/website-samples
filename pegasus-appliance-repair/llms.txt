@@ -1,0 +1,53 @@
+# Pegasus Appliance Repair
+
+> Appliance repair service in Tulsa, Oklahoma. Phone (918) 370-5406. Rated 5.0 out of 5 on Google from 48 reviews (December 2026).
+
+This is a sample website design, not the official website of Pegasus Appliance Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Pegasus Appliance Repair
+- Type: Appliance repair service
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 370-5406
+- Services: Washers and dryers; Dishwashers; Refrigerators; Ovens and stoves
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Fix or replace?)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Washers and dryers: Washers that won’t drain or spin, and dryers that run without heat.
+- Dishwashers: Dirty dishes, standing water and leaks under the door.
+- Refrigerators: Warm shelves, puddles, frost and noisy fans tracked to the part at fault.
+- Ovens and stoves: Burners that won’t light, ovens that run cold and doors that won’t seal.
+
+## Questions and answers
+
+### What does Pegasus Appliance Repair do?
+
+Pegasus Appliance Repair is an appliance repair service in Tulsa, Oklahoma. Services: washers and dryers; dishwashers; refrigerators; ovens and stoves.
+
+### Where is Pegasus Appliance Repair?
+
+Pegasus Appliance Repair serves Tulsa, Oklahoma and nearby. Call (918) 370-5406 to ask about your address.
+
+### How do I get a quote from Pegasus Appliance Repair?
+
+Call (918) 370-5406. Say what you need and where, and ask for a price.
+
+### How is Pegasus Appliance Repair rated?
+
+5.0 out of 5 on Google, from 48 reviews, as of December 2026.
+
+### Where do I find the model number?
+
+Often inside the door or lid frame, behind a drawer or on the back. A photo of the label helps a lot.
+
+### Is it worth repairing?
+
+If it’s under about half its usual life and one part has failed, often yes. Ask for the price of both choices.

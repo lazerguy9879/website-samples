@@ -1,0 +1,53 @@
+# RoofUp Roofing and Construction
+
+> Roofing company in Broken Arrow, Oklahoma. Phone (918) 873-6125. Rated 5.0 out of 5 on Google from 25 reviews (December 2026).
+
+This is a sample website design, not the official website of RoofUp Roofing and Construction. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: RoofUp Roofing and Construction
+- Type: Roofing company
+- Address: 1913 W Tacoma St # A, Broken Arrow, OK
+- Phone: (918) 873-6125
+- Services: Roof repair; Roof replacement; Leak tracing; Storm damage checks
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Roof check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Roof repair: Missing, lifted or cracked shingles swapped out and sealed so water runs off again.
+- Roof replacement: Old shingles off, the wood underneath checked, then new layers laid from the edge up.
+- Leak tracing: Water often enters far from the stain on the ceiling. The path is followed back to its start.
+- Storm damage checks: A look for bruised, creased or missing shingles after hail and high wind.
+
+## Questions and answers
+
+### What does RoofUp Roofing and Construction do?
+
+RoofUp Roofing and Construction is a roofing company in Broken Arrow, Oklahoma. Services: roof repair; roof replacement; leak tracing; storm damage checks.
+
+### Where is RoofUp Roofing and Construction?
+
+1913 W Tacoma St # A, Broken Arrow, OK.
+
+### How do I get a quote from RoofUp Roofing and Construction?
+
+Call (918) 873-6125. Say what you need and where, and ask for a price.
+
+### How is RoofUp Roofing and Construction rated?
+
+5.0 out of 5 on Google, from 25 reviews, as of December 2026.
+
+### How do I know if hail hit my roof?
+
+Look at soft metal first. Dents in gutters, vents or car hoods are a good reason to have the shingles checked.
+
+### Should I climb up and look?
+
+No. Use binoculars or photos from the ground. Wet or damaged shingles are easy to slip on.

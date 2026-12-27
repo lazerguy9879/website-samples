@@ -1,0 +1,53 @@
+# Custom Woodworks
+
+> Custom woodworking shop in Sapulpa, Oklahoma. Phone (918) 224-4276. Rated 5.0 out of 5 on Google from 10 reviews (December 2026).
+
+This is a sample website design, not the official website of Custom Woodworks. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Custom Woodworks
+- Type: Custom woodworking shop
+- Address: 221 E Hobson Ave, Sapulpa, OK
+- Phone: (918) 224-4276
+- Services: Custom cabinets; Built-ins and shelves; Furniture; Doors and trim work
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Shelf designer)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Custom cabinets: Cabinets drawn for your walls, corners and ceiling height.
+- Built-ins and shelves: Bookcases, window seats and storage that look like they were always there.
+- Furniture: Tables, benches and one-off pieces made to your size.
+- Doors and trim work: Doors, casings and mouldings made to match what’s there.
+
+## Questions and answers
+
+### What does Custom Woodworks do?
+
+Custom Woodworks is a custom woodworking shop in Sapulpa, Oklahoma. Services: custom cabinets; built-ins and shelves; furniture; doors and trim work.
+
+### Where is Custom Woodworks?
+
+221 E Hobson Ave, Sapulpa, OK.
+
+### How do I get a quote from Custom Woodworks?
+
+Call (918) 224-4276. Say what you need and where, and ask for a price.
+
+### How is Custom Woodworks rated?
+
+5.0 out of 5 on Google, from 10 reviews, as of December 2026.
+
+### What should I bring to the first talk?
+
+Rough sizes, a few photos of the space and pictures of pieces you like.
+
+### Which wood should I choose?
+
+It depends on use. Oak and maple shrug off knocks. Softer woods suit pieces that get gentle use.

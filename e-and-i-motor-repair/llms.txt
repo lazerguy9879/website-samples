@@ -1,0 +1,53 @@
+# E&I Motor Repair
+
+> Electric motor repair shop in Tulsa, Oklahoma. Phone (918) 622-5935. Rated 4.9 out of 5 on Google from 34 reviews (December 2026).
+
+This is a sample website design, not the official website of E&I Motor Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: E&I Motor Repair
+- Type: Electric motor repair shop
+- Address: 5443 S 101st E Ave, Tulsa, OK
+- Phone: (918) 622-5935
+- Services: Electric motor repair; Motor testing; Bearing replacement; Pumps and fans
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Motor check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Electric motor repair: Motors that hum, trip or run hot, opened up and put right.
+- Motor testing: Windings, insulation and current checked to see whether a repair makes sense.
+- Bearing replacement: Noisy or loose bearings pressed out and new ones fitted.
+- Pumps and fans: Pool, well, shop and ventilation motors brought back into service.
+
+## Questions and answers
+
+### What does E&I Motor Repair do?
+
+E&I Motor Repair is an electric motor repair shop in Tulsa, Oklahoma. Services: electric motor repair; motor testing; bearing replacement; pumps and fans.
+
+### Where is E&I Motor Repair?
+
+5443 S 101st E Ave, Tulsa, OK.
+
+### How do I get a quote from E&I Motor Repair?
+
+Call (918) 622-5935. Say what you need and where, and ask for a price.
+
+### How is E&I Motor Repair rated?
+
+4.9 out of 5 on Google, from 34 reviews, as of December 2026.
+
+### Repair or replace?
+
+Small, common motors are often cheaper to replace. Large or unusual ones are often worth repairing. The plate tells most of the story.
+
+### What should I send?
+
+A clear photo of the plate, plus a note of what the motor drives and what it does now.

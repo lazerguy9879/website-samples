@@ -1,0 +1,53 @@
+# The Carpet Smith
+
+> Carpet cleaning and repair company in Tulsa, Oklahoma. Phone (918) 706-4166. Rated 4.7 out of 5 on Google from 28 reviews (December 2026).
+
+This is a sample website design, not the official website of The Carpet Smith. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: The Carpet Smith
+- Type: Carpet cleaning and repair company
+- Address: 1806 S 132nd E Pl, Tulsa, OK
+- Phone: (918) 706-4166
+- Services: Carpet cleaning; Stains and odors; Stretching and repair; Rugs and stairs
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a spill)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Carpet cleaning: Traffic lanes and ground-in dirt lifted from the fibers.
+- Stains and odors: Spots and smells treated down to the pad, where they like to hide.
+- Stretching and repair: Ripples pulled flat, seams closed and small burns patched.
+- Rugs and stairs: Loose rugs and stair treads cleaned with care for the material.
+
+## Questions and answers
+
+### What does The Carpet Smith do?
+
+The Carpet Smith is a carpet cleaning and repair company in Tulsa, Oklahoma. Services: carpet cleaning; stains and odors; stretching and repair; rugs and stairs.
+
+### Where is The Carpet Smith?
+
+1806 S 132nd E Pl, Tulsa, OK.
+
+### How do I get a quote from The Carpet Smith?
+
+Call (918) 706-4166. Say what you need and where, and ask for a price.
+
+### How is The Carpet Smith rated?
+
+4.7 out of 5 on Google, from 28 reviews, as of December 2026.
+
+### How long does carpet take to dry?
+
+Often 6 to 12 hours. Fans and open doors speed it up. Wear clean socks until then.
+
+### What should I do with a fresh spill?
+
+Blot, don’t rub. Work from the edge to the middle with a white cloth and plain water.

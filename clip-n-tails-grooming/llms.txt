@@ -1,0 +1,53 @@
+# Clip-N-Tails Grooming
+
+> Dog groomer in Broken Arrow, Oklahoma. Phone (918) 841-9667. Rated 4.6 out of 5 on Google from 62 reviews (December 2026).
+
+This is a sample website design, not the official website of Clip-N-Tails Grooming. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Clip-N-Tails Grooming
+- Type: Dog groomer
+- Address: 3333 S Elm Pl, Broken Arrow, OK
+- Phone: (918) 841-9667
+- Services: Haircuts; Bath and brush; Nail trims; Matted coats
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try the clippers)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Haircuts: From a quick tidy to a short all-over clip.
+- Bath and brush: A warm wash, a full dry and a brush-out, right down to the undercoat.
+- Nail trims: Nails taken back a little at a time, so walking stays comfortable.
+- Matted coats: Tight knots eased out where it’s kind to do so, or clipped short for a fresh start.
+
+## Questions and answers
+
+### What does Clip-N-Tails Grooming do?
+
+Clip-N-Tails Grooming is a dog groomer in Broken Arrow, Oklahoma. Services: haircuts; bath and brush; nail trims; matted coats.
+
+### Where is Clip-N-Tails Grooming?
+
+3333 S Elm Pl, Broken Arrow, OK.
+
+### How do I get a quote from Clip-N-Tails Grooming?
+
+Call (918) 841-9667. Say what you need and where, and ask for a price.
+
+### How is Clip-N-Tails Grooming rated?
+
+4.6 out of 5 on Google, from 62 reviews, as of December 2026.
+
+### Can badly matted fur be saved?
+
+Small mats, often yes. When they’re tight to the skin, a short clip is the kinder choice.
+
+### How do I know the nails are too long?
+
+If you hear them click on a hard floor, it’s time.

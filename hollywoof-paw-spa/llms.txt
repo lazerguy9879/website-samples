@@ -1,0 +1,53 @@
+# Hollywoof Paw Spa
+
+> Dog groomer in Broken Arrow, Oklahoma. Phone (918) 251-7647. Rated 4.7 out of 5 on Google from 87 reviews (December 2026).
+
+This is a sample website design, not the official website of Hollywoof Paw Spa. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Hollywoof Paw Spa
+- Type: Dog groomer
+- Address: 401 N Aspen Ave, Broken Arrow, OK
+- Phone: (918) 251-7647
+- Services: The full groom; Bath and blow-dry; Paws and nails; Puppy’s first visit
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Star treatment)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- The full groom: The whole show: bath, blow-dry, haircut, nails and ears.
+- Bath and blow-dry: Washed, rinsed well and dried with a soft, full finish.
+- Paws and nails: Nails trimmed and the fur between the pads tidied.
+- Puppy’s first visit: A short, gentle first trip to learn the table, the water and the sounds.
+
+## Questions and answers
+
+### What does Hollywoof Paw Spa do?
+
+Hollywoof Paw Spa is a dog groomer in Broken Arrow, Oklahoma. Services: the full groom; bath and blow-dry; paws and nails; puppy’s first visit.
+
+### Where is Hollywoof Paw Spa?
+
+401 N Aspen Ave, Broken Arrow, OK.
+
+### How do I get a quote from Hollywoof Paw Spa?
+
+Call (918) 251-7647. Say what you need and where, and ask for a price.
+
+### How is Hollywoof Paw Spa rated?
+
+4.7 out of 5 on Google, from 87 reviews, as of December 2026.
+
+### What should I say on the first call?
+
+Breed, age, weight, and anything that worries your dog, like dryers or paws being touched.
+
+### When can a puppy have a first groom?
+
+Ask your vet about shots first. Many start around 12 to 16 weeks with a short, easy visit.

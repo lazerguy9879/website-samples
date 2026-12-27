@@ -1,0 +1,53 @@
+# Yvette’s Pet Grooming & Sitting Services
+
+> Pet grooming and sitting service in Tulsa, Oklahoma. Phone (918) 951-2249. Rated 4.6 out of 5 on Google from 51 reviews (December 2026).
+
+This is a sample website design, not the official website of Yvette’s Pet Grooming & Sitting Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Yvette’s Pet Grooming & Sitting Services
+- Type: Pet grooming and sitting service
+- Address: 5960 E Latimer St, Tulsa, OK
+- Phone: (918) 951-2249
+- Services: Pet sitting; Bath and brush; Full groom; Nail trims
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Pet years)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Pet sitting: Food, water, walks and company for your pets while you’re out of town.
+- Bath and brush: A warm wash, a full dry and a brush-out, right down to the undercoat.
+- Full groom: Bath, dry, haircut, nails and ears in one visit.
+- Nail trims: Nails taken back a little at a time, so walking stays comfortable.
+
+## Questions and answers
+
+### What does Yvette’s Pet Grooming & Sitting Services do?
+
+Yvette’s Pet Grooming & Sitting Services is a pet grooming and sitting service in Tulsa, Oklahoma. Services: pet sitting; bath and brush; full groom; nail trims.
+
+### Where is Yvette’s Pet Grooming & Sitting Services?
+
+5960 E Latimer St, Tulsa, OK.
+
+### How do I get a quote from Yvette’s Pet Grooming & Sitting Services?
+
+Call (918) 951-2249. Say what you need and where, and ask for a price.
+
+### How is Yvette’s Pet Grooming & Sitting Services rated?
+
+4.6 out of 5 on Google, from 51 reviews, as of December 2026.
+
+### What does a pet sitter need to know?
+
+Feeding times, medicine, hiding spots, your vet’s number and how to reach you.
+
+### Should I feed my dog before a visit?
+
+A light meal a few hours ahead is fine. Take a good walk first, too.

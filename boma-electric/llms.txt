@@ -1,0 +1,53 @@
+# Boma Electric
+
+> Electrician in Tulsa, Oklahoma. Phone (539) 910-7383. Rated 4.9 out of 5 on Google from 90 reviews (December 2026).
+
+This is a sample website design, not the official website of Boma Electric. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Boma Electric
+- Type: Electrician
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (539) 910-7383
+- Services: Electrical faults; Breaker panels; Ceiling fans and lights; Car charger outlets
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Quick check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Electrical faults: Flickers, trips and dead circuits tested step by step until the cause shows itself.
+- Breaker panels: Panels that trip, hum or have run out of room, repaired or replaced.
+- Ceiling fans and lights: Fans and fixtures mounted to a box that can hold them, then wired and balanced.
+- Car charger outlets: A circuit for charging at home, sized to the car and the panel.
+
+## Questions and answers
+
+### What does Boma Electric do?
+
+Boma Electric is an electrician in Tulsa, Oklahoma. Services: electrical faults; breaker panels; ceiling fans and lights; car charger outlets.
+
+### Where is Boma Electric?
+
+Boma Electric serves Tulsa, Oklahoma and nearby. Call (539) 910-7383 to ask about your address.
+
+### How do I get a quote from Boma Electric?
+
+Call (539) 910-7383. Say what you need and where, and ask for a price.
+
+### How is Boma Electric rated?
+
+4.9 out of 5 on Google, from 90 reviews, as of December 2026.
+
+### My breaker keeps tripping. Can I just reset it?
+
+Once is fine. If it trips again, leave it off. It’s doing its job, and something on that circuit needs a look.
+
+### When is it an emergency?
+
+Burning smells, scorch marks, buzzing or a warm outlet. Switch off that breaker if it’s safe, and call.

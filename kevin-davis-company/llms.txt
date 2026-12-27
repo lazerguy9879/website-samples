@@ -1,0 +1,53 @@
+# Kevin Davis Company
+
+> Topsoil and dirt work company in Tulsa, Oklahoma. Phone (918) 697-5636. Rated 4.9 out of 5 on Google from 32 reviews (December 2026).
+
+This is a sample website design, not the official website of Kevin Davis Company. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Kevin Davis Company
+- Type: Topsoil and dirt work company
+- Address: 9919 E 46th Pl, Tulsa, OK
+- Phone: (918) 697-5636
+- Services: Topsoil; Fill dirt; Gravel and rock; Grading and spreading
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Dirt calculator)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Topsoil: Dirt for lawns, beds and low spots, brought in by the load.
+- Fill dirt: Plain dirt to raise, level or backfill before the good soil goes on.
+- Gravel and rock: Rock for drives, pads, drainage and mud that won’t quit.
+- Grading and spreading: Piles spread and ground shaped so water runs away from the house.
+
+## Questions and answers
+
+### What does Kevin Davis Company do?
+
+Kevin Davis Company is a topsoil and dirt work company in Tulsa, Oklahoma. Services: topsoil; fill dirt; gravel and rock; grading and spreading.
+
+### Where is Kevin Davis Company?
+
+9919 E 46th Pl, Tulsa, OK.
+
+### How do I get a quote from Kevin Davis Company?
+
+Call (918) 697-5636. Say what you need and where, and ask for a price.
+
+### How is Kevin Davis Company rated?
+
+4.9 out of 5 on Google, from 32 reviews, as of December 2026.
+
+### What’s the difference between topsoil and fill?
+
+Topsoil grows things. Fill is for raising and leveling, and goes underneath.
+
+### How much space does a dump truck need?
+
+A firm path about 10 feet wide, with no low wires or branches where the bed goes up.

@@ -1,0 +1,53 @@
+# RoofHawk
+
+> Roofing company in Broken Arrow, Oklahoma. Phone (918) 994-1321. Rated 4.7 out of 5 on Google from 68 reviews (December 2026).
+
+This is a sample website design, not the official website of RoofHawk. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: RoofHawk
+- Type: Roofing company
+- Address: 614 S Aspen Ave, Broken Arrow, OK
+- Phone: (918) 994-1321
+- Services: Storm damage checks; Roof repair; New roofs; Flashing and gutters
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Hail guide)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Storm damage checks: A look for bruised, creased or missing shingles after hail and high wind.
+- Roof repair: Missing, lifted or cracked shingles swapped out and sealed so water runs off again.
+- New roofs: Old layers off, bare wood checked, then underlayment and new shingles laid from the edge up.
+- Flashing and gutters: The metal around chimneys, walls and edges, where many leaks begin.
+
+## Questions and answers
+
+### What does RoofHawk do?
+
+RoofHawk is a roofing company in Broken Arrow, Oklahoma. Services: storm damage checks; roof repair; new roofs; flashing and gutters.
+
+### Where is RoofHawk?
+
+614 S Aspen Ave, Broken Arrow, OK.
+
+### How do I get a quote from RoofHawk?
+
+Call (918) 994-1321. Say what you need and where, and ask for a price.
+
+### How is RoofHawk rated?
+
+4.7 out of 5 on Google, from 68 reviews, as of December 2026.
+
+### How do I know if hail hit my roof?
+
+Look at soft metal first. Dents in gutters, vents or car hoods are a good reason to have the shingles checked.
+
+### Should I climb up and look?
+
+No. Use binoculars or photos from the ground. Wet or damaged shingles are easy to slip on.

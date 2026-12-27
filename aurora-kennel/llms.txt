@@ -1,0 +1,53 @@
+# Aurora Kennel
+
+> Kennel and dog groomer in Tulsa, Oklahoma. Phone (918) 250-3911. Rated 4.6 out of 5 on Google from 116 reviews (December 2026).
+
+This is a sample website design, not the official website of Aurora Kennel. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Aurora Kennel
+- Type: Kennel and dog groomer
+- Address: 9721 E 61st St, Tulsa, OK
+- Phone: (918) 250-3911
+- Services: Overnight boarding; Bath and brush; Full groom; Nail trims
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Packing list)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Overnight boarding: A place for your dog to sleep, eat and stretch while you’re away.
+- Bath and brush: A warm wash, a full dry and a brush-out, right down to the undercoat.
+- Full groom: Bath, dry, haircut, nails and ears in one visit.
+- Nail trims: Nails taken back a little at a time, so walking stays comfortable.
+
+## Questions and answers
+
+### What does Aurora Kennel do?
+
+Aurora Kennel is a kennel and dog groomer in Tulsa, Oklahoma. Services: overnight boarding; bath and brush; full groom; nail trims.
+
+### Where is Aurora Kennel?
+
+9721 E 61st St, Tulsa, OK.
+
+### How do I get a quote from Aurora Kennel?
+
+Call (918) 250-3911. Say what you need and where, and ask for a price.
+
+### How is Aurora Kennel rated?
+
+4.6 out of 5 on Google, from 116 reviews, as of December 2026.
+
+### What should I pack for a stay?
+
+Their own food, any medicine, a contact for your vet and something that smells of home.
+
+### Which shots are usually asked for?
+
+Rabies is the usual one. Many places also ask for distemper and kennel cough. Have your records handy.

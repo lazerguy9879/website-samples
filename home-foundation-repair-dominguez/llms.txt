@@ -1,0 +1,53 @@
+# Home Foundation Repair Dominguez
+
+> Foundation repair company in Tulsa, Oklahoma. Phone (786) 760-6669. Rated 4.8 out of 5 on Google from 28 reviews (December 2026).
+
+This is a sample website design, not the official website of Home Foundation Repair Dominguez. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Home Foundation Repair Dominguez
+- Type: Foundation repair company
+- Address: 6733 E Jasper St, Tulsa, OK
+- Phone: (786) 760-6669
+- Services: Foundation repair; Pier and beam leveling; Slab cracks; Drainage around the house
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Crack check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Foundation repair: Sinking corners and settling walls lifted, supported and made steady.
+- Pier and beam leveling: Low spots under older houses shimmed, braced and brought back to level.
+- Slab cracks: Cracks checked for movement, then filled or tied together.
+- Drainage around the house: Rainwater led away before it can swell or wash out the soil.
+
+## Questions and answers
+
+### What does Home Foundation Repair Dominguez do?
+
+Home Foundation Repair Dominguez is a foundation repair company in Tulsa, Oklahoma. Services: foundation repair; pier and beam leveling; slab cracks; drainage around the house.
+
+### Where is Home Foundation Repair Dominguez?
+
+6733 E Jasper St, Tulsa, OK.
+
+### How do I get a quote from Home Foundation Repair Dominguez?
+
+Call (786) 760-6669. Say what you need and where, and ask for a price.
+
+### How is Home Foundation Repair Dominguez rated?
+
+4.8 out of 5 on Google, from 28 reviews, as of December 2026.
+
+### Are all cracks serious?
+
+No. Hairline cracks are common. Watch for ones wider than a quarter inch, or where one side sits higher.
+
+### Why do houses move so much here?
+
+Oklahoma clay swells when wet and shrinks when dry. Keeping the soil evenly damp helps.

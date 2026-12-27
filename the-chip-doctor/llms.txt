@@ -1,0 +1,53 @@
+# The Chip Doctor
+
+> Windshield repair service in Tulsa, Oklahoma. Phone (918) 880-2656. Rated 5.0 out of 5 on Google from 65 reviews (December 2026).
+
+This is a sample website design, not the official website of The Chip Doctor. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: The Chip Doctor
+- Type: Windshield repair service
+- Address: 10221 E 98th St, Tulsa, OK
+- Phone: (918) 880-2656
+- Services: Rock chip repair; Crack repair; Repair or replace checks; Fleet vehicles
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Chip exam)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Rock chip repair: Air drawn out of the chip and clear resin pushed in, then set and polished flat.
+- Crack repair: Short cracks filled to help stop them running across the glass.
+- Repair or replace checks: A straight look at whether the glass can be saved.
+- Fleet vehicles: Vans and trucks seen together, where they’re parked.
+
+## Questions and answers
+
+### What does The Chip Doctor do?
+
+The Chip Doctor is a windshield repair service in Tulsa, Oklahoma. Services: rock chip repair; crack repair; repair or replace checks; fleet vehicles.
+
+### Where is The Chip Doctor?
+
+10221 E 98th St, Tulsa, OK.
+
+### How do I get a quote from The Chip Doctor?
+
+Call (918) 880-2656. Say what you need and where, and ask for a price.
+
+### How is The Chip Doctor rated?
+
+5.0 out of 5 on Google, from 65 reviews, as of December 2026.
+
+### Can this chip be repaired?
+
+Often, if it’s smaller than a quarter and away from the edge. Chips right in the driver’s view may need new glass.
+
+### What should I do until it’s seen?
+
+Put clear tape over it to keep dirt out, and avoid blasting it with heat or cold air.

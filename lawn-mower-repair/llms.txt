@@ -1,0 +1,53 @@
+# Lawn Mower Repair
+
+> Lawn mower repair shop in Tulsa, Oklahoma. Phone (918) 398-3081. Rated 4.7 out of 5 on Google from 135 reviews (December 2026).
+
+This is a sample website design, not the official website of Lawn Mower Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Lawn Mower Repair
+- Type: Lawn mower repair shop
+- Address: 3523 E Admiral Pl, Tulsa, OK
+- Phone: (918) 398-3081
+- Services: Mowers that won’t start; Blade sharpening; Mower tune-ups; Belts, wheels and cables
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Mower check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Mowers that won’t start: Fuel, spark and air checked in turn until it fires.
+- Blade sharpening: Dull edges ground true and balanced, so grass is cut instead of torn.
+- Mower tune-ups: Oil, plug, filter and blade seen to before the season gets busy.
+- Belts, wheels and cables: Worn drive belts, wobbly wheels and stretched cables replaced.
+
+## Questions and answers
+
+### What does Lawn Mower Repair do?
+
+Lawn Mower Repair is a lawn mower repair shop in Tulsa, Oklahoma. Services: mowers that won’t start; blade sharpening; mower tune-ups; belts, wheels and cables.
+
+### Where is Lawn Mower Repair?
+
+3523 E Admiral Pl, Tulsa, OK.
+
+### How do I get a quote from Lawn Mower Repair?
+
+Call (918) 398-3081. Say what you need and where, and ask for a price.
+
+### How is Lawn Mower Repair rated?
+
+4.7 out of 5 on Google, from 135 reviews, as of December 2026.
+
+### Why won’t it start after winter?
+
+Old gas is the usual reason. It turns gummy in a few months and blocks the small passages in the carburetor.
+
+### How often should blades be sharpened?
+
+About every 20 to 25 hours of mowing. Torn, brown grass tips mean it’s time.

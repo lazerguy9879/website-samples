@@ -1,0 +1,53 @@
+# Ethic Welding & Fabrication
+
+> Welding and fabrication shop in Tulsa, Oklahoma. Phone (918) 869-3902. Rated 4.9 out of 5 on Google from 55 reviews (December 2026).
+
+This is a sample website design, not the official website of Ethic Welding & Fabrication. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Ethic Welding & Fabrication
+- Type: Welding and fabrication shop
+- Address: 5801 E 22nd St, Tulsa, OK
+- Phone: (918) 869-3902
+- Services: Welding repairs; Custom fabrication; Gates and handrails; Aluminum and stainless
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Metal check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Welding repairs: Cracked, bent and broken metal cut back to sound material and joined again.
+- Custom fabrication: Brackets, frames and one-off parts made from a drawing, sample or idea.
+- Gates and handrails: Gates that sag and rails that wobble, repaired or built new.
+- Aluminum and stainless: Thin, shiny and fussy metals that need a different touch from plain steel.
+
+## Questions and answers
+
+### What does Ethic Welding & Fabrication do?
+
+Ethic Welding & Fabrication is a welding and fabrication shop in Tulsa, Oklahoma. Services: welding repairs; custom fabrication; gates and handrails; aluminum and stainless.
+
+### Where is Ethic Welding & Fabrication?
+
+5801 E 22nd St, Tulsa, OK.
+
+### How do I get a quote from Ethic Welding & Fabrication?
+
+Call (918) 869-3902. Say what you need and where, and ask for a price.
+
+### How is Ethic Welding & Fabrication rated?
+
+4.9 out of 5 on Google, from 55 reviews, as of December 2026.
+
+### Can cracked metal be welded?
+
+Often, yes. It depends on the metal and why it cracked. Clean photos from two sides help.
+
+### How can I tell steel from aluminum?
+
+Try a magnet. It grabs plain steel. It won’t stick to aluminum, or to many stainless steels.

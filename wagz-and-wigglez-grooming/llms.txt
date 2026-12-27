@@ -1,0 +1,53 @@
+# Wagz & Wigglez Grooming
+
+> Dog groomer in Broken Arrow, Oklahoma. Phone (918) 933-3913. Rated 4.5 out of 5 on Google from 131 reviews (December 2026).
+
+This is a sample website design, not the official website of Wagz & Wigglez Grooming. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Wagz & Wigglez Grooming
+- Type: Dog groomer
+- Address: 8206 S Elm Pl, Broken Arrow, OK
+- Phone: (918) 933-3913
+- Services: Bath and brush; Haircuts; De-shedding; Puppy’s first visit
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Coat check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Bath and brush: A warm wash, a full dry and a brush-out, right down to the undercoat.
+- Haircuts: From a quick tidy to a short all-over clip.
+- De-shedding: Loose undercoat worked out before it ends up on your sofa.
+- Puppy’s first visit: A short, gentle first trip to learn the table, the water and the sounds.
+
+## Questions and answers
+
+### What does Wagz & Wigglez Grooming do?
+
+Wagz & Wigglez Grooming is a dog groomer in Broken Arrow, Oklahoma. Services: bath and brush; haircuts; de-shedding; puppy’s first visit.
+
+### Where is Wagz & Wigglez Grooming?
+
+8206 S Elm Pl, Broken Arrow, OK.
+
+### How do I get a quote from Wagz & Wigglez Grooming?
+
+Call (918) 933-3913. Say what you need and where, and ask for a price.
+
+### How is Wagz & Wigglez Grooming rated?
+
+4.5 out of 5 on Google, from 131 reviews, as of December 2026.
+
+### Should I shave my dog for summer?
+
+Not double-coated breeds. That undercoat helps keep heat out. Brushing it through does more good.
+
+### How often should I brush at home?
+
+Two or three times a week for long or curly coats. Once a week does for short ones.

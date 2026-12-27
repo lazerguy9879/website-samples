@@ -1,0 +1,53 @@
+# Scrub Window Cleaning
+
+> Window cleaning company in Owasso, Oklahoma. Phone (918) 829-6647. Rated 5.0 out of 5 on Google from 327 reviews (December 2026).
+
+This is a sample website design, not the official website of Scrub Window Cleaning. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Scrub Window Cleaning
+- Type: Window cleaning company
+- Address: 10206 E 100th Pl N, Owasso, OK
+- Phone: (918) 829-6647
+- Services: Inside and outside glass; Screens and tracks; Hard water spots; Storefront windows
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Clean a window)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Inside and outside glass: Both sides washed and dried, with sills wiped down.
+- Screens and tracks: Dust and bugs out of the screens, grit out of the tracks.
+- Hard water spots: White mineral marks from sprinklers worked off the glass.
+- Storefront windows: Entry doors and display glass kept clear on a regular round.
+
+## Questions and answers
+
+### What does Scrub Window Cleaning do?
+
+Scrub Window Cleaning is a window cleaning company in Owasso, Oklahoma. Services: inside and outside glass; screens and tracks; hard water spots; storefront windows.
+
+### Where is Scrub Window Cleaning?
+
+10206 E 100th Pl N, Owasso, OK.
+
+### How do I get a quote from Scrub Window Cleaning?
+
+Call (918) 829-6647. Say what you need and where, and ask for a price.
+
+### How is Scrub Window Cleaning rated?
+
+5.0 out of 5 on Google, from 327 reviews, as of December 2026.
+
+### How often should windows be cleaned?
+
+Twice a year suits most houses. Trees, sprinklers and busy roads all call for more.
+
+### Why do streaks come back?
+
+Soap left behind, or washing in full sun. The water dries before it can be wiped away.

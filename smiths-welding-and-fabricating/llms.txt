@@ -1,0 +1,53 @@
+# Smith’s Welding & Fabricating
+
+> Welding and fabrication shop in Tulsa, Oklahoma. Phone (918) 446-2293. Rated 5.0 out of 5 on Google from 35 reviews (December 2026).
+
+This is a sample website design, not the official website of Smith’s Welding & Fabricating. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Smith’s Welding & Fabricating
+- Type: Welding and fabrication shop
+- Address: 5301 S Union Ave, Tulsa, OK
+- Phone: (918) 446-2293
+- Services: Welding repairs; Custom fabrication; Steel parts; Aluminum and stainless
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Weight calculator)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Welding repairs: Cracked, bent and broken metal cut back to sound material and joined again.
+- Custom fabrication: Brackets, frames and one-off parts made from a drawing, sample or idea.
+- Steel parts: Plate, tube and angle cut and welded to your sizes.
+- Aluminum and stainless: Thin, shiny and fussy metals that need a different touch from plain steel.
+
+## Questions and answers
+
+### What does Smith’s Welding & Fabricating do?
+
+Smith’s Welding & Fabricating is a welding and fabrication shop in Tulsa, Oklahoma. Services: welding repairs; custom fabrication; steel parts; aluminum and stainless.
+
+### Where is Smith’s Welding & Fabricating?
+
+5301 S Union Ave, Tulsa, OK.
+
+### How do I get a quote from Smith’s Welding & Fabricating?
+
+Call (918) 446-2293. Say what you need and where, and ask for a price.
+
+### How is Smith’s Welding & Fabricating rated?
+
+5.0 out of 5 on Google, from 35 reviews, as of December 2026.
+
+### Can cracked metal be welded?
+
+Often, yes. It depends on the metal and why it cracked. Clean photos from two sides help.
+
+### How can I tell steel from aluminum?
+
+Try a magnet. It grabs plain steel. It won’t stick to aluminum, or to many stainless steels.

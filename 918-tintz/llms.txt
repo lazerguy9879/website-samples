@@ -1,0 +1,53 @@
+# 918 Tintz
+
+> Window tint shop in Tulsa, Oklahoma. Phone (918) 882-5477. Rated 4.9 out of 5 on Google from 14 reviews (December 2026).
+
+This is a sample website design, not the official website of 918 Tintz. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: 918 Tintz
+- Type: Window tint shop
+- Address: 11331 E 20th St, Tulsa, OK
+- Phone: (918) 882-5477
+- Services: Car window tint; Truck and SUV tint; Old tint removal; Home and office film
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a shade)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Car window tint: Film cut to each window to take the edge off heat and glare.
+- Truck and SUV tint: Front doors matched to the back, or the whole cab done.
+- Old tint removal: Purple, bubbled or peeling film taken off, glue and all.
+- Home and office film: Film for hot rooms, faded floors and glare on screens.
+
+## Questions and answers
+
+### What does 918 Tintz do?
+
+918 Tintz is a window tint shop in Tulsa, Oklahoma. Services: car window tint; truck and SUV tint; old tint removal; home and office film.
+
+### Where is 918 Tintz?
+
+11331 E 20th St, Tulsa, OK.
+
+### How do I get a quote from 918 Tintz?
+
+Call (918) 882-5477. Say what you need and where, and ask for a price.
+
+### How is 918 Tintz rated?
+
+4.9 out of 5 on Google, from 14 reviews, as of December 2026.
+
+### How dark can I go?
+
+State law sets limits for each window. Ask for the current rule on your vehicle before you pick.
+
+### How long until I can roll the windows down?
+
+Give it a few days. Small water bubbles are normal while the film dries.

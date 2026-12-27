@@ -1,0 +1,53 @@
+# Gateway Diesel Repair
+
+> Diesel repair shop in Tulsa, Oklahoma. Phone (918) 960-0168. Rated 4.7 out of 5 on Google from 31 reviews (December 2026).
+
+This is a sample website design, not the official website of Gateway Diesel Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Gateway Diesel Repair
+- Type: Diesel repair shop
+- Address: 6131 E 21st St, Tulsa, OK
+- Phone: (918) 960-0168
+- Services: Diesel engine repair; Fuel systems; Truck brakes; Diesel maintenance
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Truck check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Diesel engine repair: Hard starts, smoke, leaks and lost power tracked down and fixed.
+- Fuel systems: Injectors, pumps, filters and air leaks tested under pressure.
+- Truck brakes: Air and hydraulic brakes, drums, pads and lines checked and repaired.
+- Diesel maintenance: Oil, filters and fluids done by miles or hours, before trouble starts.
+
+## Questions and answers
+
+### What does Gateway Diesel Repair do?
+
+Gateway Diesel Repair is a diesel repair shop in Tulsa, Oklahoma. Services: diesel engine repair; fuel systems; truck brakes; diesel maintenance.
+
+### Where is Gateway Diesel Repair?
+
+6131 E 21st St, Tulsa, OK.
+
+### How do I get a quote from Gateway Diesel Repair?
+
+Call (918) 960-0168. Say what you need and where, and ask for a price.
+
+### How is Gateway Diesel Repair rated?
+
+4.7 out of 5 on Google, from 31 reviews, as of December 2026.
+
+### What does smoke color mean?
+
+Black often points to too much fuel or too little air. White can be unburned fuel or coolant. Blue is usually oil.
+
+### Why does it start badly in the cold?
+
+Weak glow plugs, tired batteries and thick fuel are the usual reasons.

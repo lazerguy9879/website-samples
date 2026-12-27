@@ -1,0 +1,53 @@
+# A Granite & Cabinetry Solutions
+
+> Countertop and cabinet company in Tulsa, Oklahoma. Phone (918) 924-8216. Rated 5.0 out of 5 on Google from 16 reviews (December 2026).
+
+This is a sample website design, not the official website of A Granite & Cabinetry Solutions. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: A Granite & Cabinetry Solutions
+- Type: Countertop and cabinet company
+- Address: 1117 S Erie Ave, Tulsa, OK
+- Phone: (918) 924-8216
+- Services: Granite countertops; Quartz countertops; Kitchen cabinets; Bathroom vanities
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Kitchen mixer)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Granite countertops: Natural stone measured, cut and set, with edges finished to suit.
+- Quartz countertops: Man-made stone with an even look and very little upkeep.
+- Kitchen cabinets: Boxes, doors and drawers laid out around how you cook.
+- Bathroom vanities: A cabinet, top and sink that fit the wall and the plumbing.
+
+## Questions and answers
+
+### What does A Granite & Cabinetry Solutions do?
+
+A Granite & Cabinetry Solutions is a countertop and cabinet company in Tulsa, Oklahoma. Services: granite countertops; quartz countertops; kitchen cabinets; bathroom vanities.
+
+### Where is A Granite & Cabinetry Solutions?
+
+1117 S Erie Ave, Tulsa, OK.
+
+### How do I get a quote from A Granite & Cabinetry Solutions?
+
+Call (918) 924-8216. Say what you need and where, and ask for a price.
+
+### How is A Granite & Cabinetry Solutions rated?
+
+5.0 out of 5 on Google, from 16 reviews, as of December 2026.
+
+### Does granite need sealing?
+
+Most does, about once a year. Drip some water on it. If it darkens, it’s ready for sealer.
+
+### Can I put a hot pan on it?
+
+Use a trivet. Granite takes heat well, but quartz can scorch, and sudden heat is hard on both.

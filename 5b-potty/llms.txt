@@ -1,0 +1,53 @@
+# 5B Potty
+
+> Portable toilet company in Beggs, Oklahoma. Phone (918) 277-6612. Rated 4.8 out of 5 on Google from 93 reviews (December 2026).
+
+This is a sample website design, not the official website of 5B Potty. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: 5B Potty
+- Type: Portable toilet company
+- Address: 7100 Seay Rd, Beggs, OK
+- Phone: (918) 277-6612
+- Services: Event toilets; Job site toilets; Delivery and pickup; Cleaning and restocking
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Count the units)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Event toilets: Units for weddings, fairs, reunions and race days.
+- Job site toilets: Units placed on site and serviced while the work goes on.
+- Delivery and pickup: Set down on level ground, then collected when you’re finished.
+- Cleaning and restocking: Tanks pumped, surfaces scrubbed and paper topped up.
+
+## Questions and answers
+
+### What does 5B Potty do?
+
+5B Potty is a portable toilet company in Beggs, Oklahoma. Services: event toilets; job site toilets; delivery and pickup; cleaning and restocking.
+
+### Where is 5B Potty?
+
+7100 Seay Rd, Beggs, OK.
+
+### How do I get a quote from 5B Potty?
+
+Call (918) 277-6612. Say what you need and where, and ask for a price.
+
+### How is 5B Potty rated?
+
+4.8 out of 5 on Google, from 93 reviews, as of December 2026.
+
+### How many units do I need?
+
+A common guide is one unit for every 50 guests over four hours. Add more for longer events or if drinks are served.
+
+### Where should they go?
+
+On level ground a truck can reach, downwind, and a short walk from food.

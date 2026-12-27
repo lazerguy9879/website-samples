@@ -1,0 +1,53 @@
+# BJS Wrecker
+
+> Towing company in Tulsa, Oklahoma. Phone (918) 627-1171. Rated 4.7 out of 5 on Google from 53 reviews (December 2026).
+
+This is a sample website design, not the official website of BJS Wrecker. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: BJS Wrecker
+- Type: Towing company
+- Address: 6820 E 44th St, Tulsa, OK
+- Phone: (918) 627-1171
+- Services: Towing; Jump starts; Lockouts; Winch-outs
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Stuck?)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Towing: Your car lifted, strapped down and taken where you need it.
+- Jump starts: A flat battery woken up so you can drive to get it tested.
+- Lockouts: Keys on the seat, doors shut. The door opened without breaking glass.
+- Winch-outs: Pulled back to solid ground from mud, ditches and wet grass.
+
+## Questions and answers
+
+### What does BJS Wrecker do?
+
+BJS Wrecker is a towing company in Tulsa, Oklahoma. Services: towing; jump starts; lockouts; winch-outs.
+
+### Where is BJS Wrecker?
+
+6820 E 44th St, Tulsa, OK.
+
+### How do I get a quote from BJS Wrecker?
+
+Call (918) 627-1171. Say what you need and where, and ask for a price.
+
+### How is BJS Wrecker rated?
+
+4.7 out of 5 on Google, from 53 reviews, as of December 2026.
+
+### Where should I wait?
+
+Away from traffic, behind a barrier if there is one. On a busy highway, staying belted in may be safer than standing outside.
+
+### What will the driver ask?
+
+Where you are, which way you were heading, what the car is, and where it needs to go.

@@ -1,0 +1,53 @@
+# Solutions Hardwood Floors
+
+> Flooring contractor in Tulsa, Oklahoma. Phone (918) 344-5199. Rated 5.0 out of 5 on Google from 23 reviews (December 2026).
+
+This is a sample website design, not the official website of Solutions Hardwood Floors. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Solutions Hardwood Floors
+- Type: Flooring contractor
+- Address: 14881 E 37th Pl, Tulsa, OK
+- Phone: (918) 344-5199
+- Services: Hardwood installation; Sanding and refinishing; Board repairs; Stain and finish
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try the boards)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Hardwood installation: Boards left to settle, laid out for looks, then fixed and trimmed at the edges.
+- Sanding and refinishing: Scratches and old finish sanded away, then fresh coats put down.
+- Board repairs: Cupped, split or stained boards cut out and matched with new ones.
+- Stain and finish: Color and sheen tried on your own boards before the whole floor is done.
+
+## Questions and answers
+
+### What does Solutions Hardwood Floors do?
+
+Solutions Hardwood Floors is a flooring contractor in Tulsa, Oklahoma. Services: hardwood installation; sanding and refinishing; board repairs; stain and finish.
+
+### Where is Solutions Hardwood Floors?
+
+14881 E 37th Pl, Tulsa, OK.
+
+### How do I get a quote from Solutions Hardwood Floors?
+
+Call (918) 344-5199. Say what you need and where, and ask for a price.
+
+### How is Solutions Hardwood Floors rated?
+
+5.0 out of 5 on Google, from 23 reviews, as of December 2026.
+
+### How long before I can walk on it?
+
+It depends on the floor. Click-together planks are ready right away. Fresh finish on wood needs at least a day in socks, longer for furniture.
+
+### Why do boards sit in the house first?
+
+Wood swells and shrinks with the air. A few days indoors lets it settle before it’s fixed down.

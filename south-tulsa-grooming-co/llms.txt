@@ -1,0 +1,53 @@
+# South Tulsa Grooming Co.
+
+> Dog groomer in Tulsa, Oklahoma. Phone (918) 861-3157. Rated 4.9 out of 5 on Google from 58 reviews (December 2026).
+
+This is a sample website design, not the official website of South Tulsa Grooming Co.. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: South Tulsa Grooming Co.
+- Type: Dog groomer
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 861-3157
+- Services: Bath and brush; Full groom; Nail trims; De-shedding
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Coat guide)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Bath and brush: A warm wash, a full dry and a brush-out, right down to the undercoat.
+- Full groom: Bath, dry, haircut, nails and ears in one visit.
+- Nail trims: Nails taken back a little at a time, so walking stays comfortable.
+- De-shedding: Loose undercoat worked out before it ends up on your sofa.
+
+## Questions and answers
+
+### What does South Tulsa Grooming Co. do?
+
+South Tulsa Grooming Co. is a dog groomer in Tulsa, Oklahoma. Services: bath and brush; full groom; nail trims; de-shedding.
+
+### Where is South Tulsa Grooming Co.?
+
+South Tulsa Grooming Co. serves Tulsa, Oklahoma and nearby. Call (918) 861-3157 to ask about your address.
+
+### How do I get a quote from South Tulsa Grooming Co.?
+
+Call (918) 861-3157. Say what you need and where, and ask for a price.
+
+### How is South Tulsa Grooming Co. rated?
+
+4.9 out of 5 on Google, from 58 reviews, as of December 2026.
+
+### How often should a dog be groomed?
+
+Every four to eight weeks suits most curly or long coats. Short coats can go longer between visits.
+
+### How often should I brush at home?
+
+Two or three times a week for long or curly coats. Once a week does for short ones.

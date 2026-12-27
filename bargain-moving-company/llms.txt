@@ -1,0 +1,53 @@
+# Bargain Moving Company
+
+> Moving company in Tulsa, Oklahoma. Phone (918) 760-7303. Rated 4.6 out of 5 on Google from 71 reviews (December 2026).
+
+This is a sample website design, not the official website of Bargain Moving Company. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Bargain Moving Company
+- Type: Moving company
+- Address: 5553 S Peoria Ave Ste 116, Tulsa, OK
+- Phone: (918) 760-7303
+- Services: Home moves; Packing help; Loading and unloading; Furniture moving
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Box counter)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Home moves: Wrapped, carried, loaded and set down in the right room at the other end.
+- Packing help: Boxes, paper and tape put to work on kitchens, closets and anything breakable.
+- Loading and unloading: Muscle for the truck, trailer or container you’ve already booked.
+- Furniture moving: One heavy piece or a few, moved across town or just across the house.
+
+## Questions and answers
+
+### What does Bargain Moving Company do?
+
+Bargain Moving Company is a moving company in Tulsa, Oklahoma. Services: home moves; packing help; loading and unloading; furniture moving.
+
+### Where is Bargain Moving Company?
+
+5553 S Peoria Ave Ste 116, Tulsa, OK.
+
+### How do I get a quote from Bargain Moving Company?
+
+Call (918) 760-7303. Say what you need and where, and ask for a price.
+
+### How is Bargain Moving Company rated?
+
+4.6 out of 5 on Google, from 71 reviews, as of December 2026.
+
+### When should I book?
+
+As early as you can. The end of the month, weekends and summer fill up first.
+
+### What should I carry myself?
+
+Papers, medicine, keys, chargers and anything you’d hate to lose. Keep them in your own car.

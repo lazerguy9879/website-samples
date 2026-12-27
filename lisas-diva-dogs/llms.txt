@@ -1,0 +1,53 @@
+# Lisa’s Diva Dogs
+
+> Dog groomer in Tulsa, Oklahoma. Phone (918) 992-5211. Rated 4.7 out of 5 on Google from 156 reviews (December 2026).
+
+This is a sample website design, not the official website of Lisa’s Diva Dogs. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Lisa’s Diva Dogs
+- Type: Dog groomer
+- Address: 5800 S Lewis Ave, Tulsa, OK
+- Phone: (918) 992-5211
+- Services: Full groom; Bath and blow-dry; Breed trims; Paws and nails
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Collar picker)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Full groom: Bath, dry, haircut, nails and ears in one visit.
+- Bath and blow-dry: Washed, rinsed well and dried with a soft, full finish.
+- Breed trims: Cuts that follow the classic outline for the breed, or a softer everyday version.
+- Paws and nails: Nails trimmed and the fur between the pads tidied.
+
+## Questions and answers
+
+### What does Lisa’s Diva Dogs do?
+
+Lisa’s Diva Dogs is a dog groomer in Tulsa, Oklahoma. Services: full groom; bath and blow-dry; breed trims; paws and nails.
+
+### Where is Lisa’s Diva Dogs?
+
+5800 S Lewis Ave, Tulsa, OK.
+
+### How do I get a quote from Lisa’s Diva Dogs?
+
+Call (918) 992-5211. Say what you need and where, and ask for a price.
+
+### How is Lisa’s Diva Dogs rated?
+
+4.7 out of 5 on Google, from 156 reviews, as of December 2026.
+
+### Should I shave my dog for summer?
+
+Not double-coated breeds. That undercoat helps keep heat out. Brushing it through does more good.
+
+### How often should a dog be groomed?
+
+Every four to eight weeks suits most curly or long coats. Short coats can go longer between visits.

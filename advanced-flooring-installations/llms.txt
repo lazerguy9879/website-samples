@@ -1,0 +1,53 @@
+# Advanced Flooring Installations
+
+> Flooring contractor in Collinsville, Oklahoma. Phone (918) 637-0663. Rated 4.8 out of 5 on Google from 70 reviews (December 2026).
+
+This is a sample website design, not the official website of Advanced Flooring Installations. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Advanced Flooring Installations
+- Type: Flooring contractor
+- Address: 13312 N 97th E Ave, Collinsville, OK
+- Phone: (918) 637-0663
+- Services: Hardwood installation; Laminate and vinyl plank; Carpet installation; Tile floors
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a floor)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Hardwood installation: Boards left to settle, laid out for looks, then fixed and trimmed at the edges.
+- Laminate and vinyl plank: Click-together floors laid over a flat, dry base.
+- Carpet installation: Old carpet out, new pad down, new carpet stretched and trimmed.
+- Tile floors: A flat base, a planned layout and even joints from wall to wall.
+
+## Questions and answers
+
+### What does Advanced Flooring Installations do?
+
+Advanced Flooring Installations is a flooring contractor in Collinsville, Oklahoma. Services: hardwood installation; laminate and vinyl plank; carpet installation; tile floors.
+
+### Where is Advanced Flooring Installations?
+
+13312 N 97th E Ave, Collinsville, OK.
+
+### How do I get a quote from Advanced Flooring Installations?
+
+Call (918) 637-0663. Say what you need and where, and ask for a price.
+
+### How is Advanced Flooring Installations rated?
+
+4.8 out of 5 on Google, from 70 reviews, as of December 2026.
+
+### How long before I can walk on it?
+
+It depends on the floor. Click-together planks are ready right away. Fresh finish on wood needs at least a day in socks, longer for furniture.
+
+### Why do boards sit in the house first?
+
+Wood swells and shrinks with the air. A few days indoors lets it settle before it’s fixed down.

@@ -1,0 +1,53 @@
+# Broken Arrow Mower Repair
+
+> Lawn mower repair shop in Broken Arrow, Oklahoma. Phone (918) 260-7385. Rated 5.0 out of 5 on Google from 34 reviews (December 2026).
+
+This is a sample website design, not the official website of Broken Arrow Mower Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Broken Arrow Mower Repair
+- Type: Lawn mower repair shop
+- Address: 4451 S 241st E Ave, Broken Arrow, OK
+- Phone: (918) 260-7385
+- Services: Riding mowers; Push mowers; Blade sharpening; Trimmers and blowers
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Season guide)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Riding mowers: Starting, steering, belts and decks on lawn tractors and zero-turns.
+- Push mowers: Starting trouble, rough running and dull blades on walk-behind mowers.
+- Blade sharpening: Dull edges ground true and balanced, so grass is cut instead of torn.
+- Trimmers and blowers: Small two-stroke engines that flood, stall or refuse to pull.
+
+## Questions and answers
+
+### What does Broken Arrow Mower Repair do?
+
+Broken Arrow Mower Repair is a lawn mower repair shop in Broken Arrow, Oklahoma. Services: riding mowers; push mowers; blade sharpening; trimmers and blowers.
+
+### Where is Broken Arrow Mower Repair?
+
+4451 S 241st E Ave, Broken Arrow, OK.
+
+### How do I get a quote from Broken Arrow Mower Repair?
+
+Call (918) 260-7385. Say what you need and where, and ask for a price.
+
+### How is Broken Arrow Mower Repair rated?
+
+5.0 out of 5 on Google, from 34 reviews, as of December 2026.
+
+### Why won’t it start after winter?
+
+Old gas is the usual reason. It turns gummy in a few months and blocks the small passages in the carburetor.
+
+### How often should blades be sharpened?
+
+About every 20 to 25 hours of mowing. Torn, brown grass tips mean it’s time.

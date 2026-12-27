@@ -1,0 +1,53 @@
+# Absolute Vinyl Pools
+
+> Pool contractor in Tulsa, Oklahoma. Phone (918) 557-2613. Rated 5.0 out of 5 on Google from 21 reviews (December 2026).
+
+This is a sample website design, not the official website of Absolute Vinyl Pools. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Absolute Vinyl Pools
+- Type: Pool contractor
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 557-2613
+- Services: Vinyl liner replacement; Leak checks; Pool openings and closings; Pumps and filters
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Pool calculator)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Vinyl liner replacement: Old liner out, floor smoothed, new liner fitted without wrinkles.
+- Leak checks: Water loss measured and traced to the liner, the fittings or the plumbing.
+- Pool openings and closings: Covers, chemicals, lines and equipment made ready for summer or for frost.
+- Pumps and filters: Weak flow, loud pumps and cloudy water traced to the equipment.
+
+## Questions and answers
+
+### What does Absolute Vinyl Pools do?
+
+Absolute Vinyl Pools is a pool contractor in Tulsa, Oklahoma. Services: vinyl liner replacement; leak checks; pool openings and closings; pumps and filters.
+
+### Where is Absolute Vinyl Pools?
+
+Absolute Vinyl Pools serves Tulsa, Oklahoma and nearby. Call (918) 557-2613 to ask about your address.
+
+### How do I get a quote from Absolute Vinyl Pools?
+
+Call (918) 557-2613. Say what you need and where, and ask for a price.
+
+### How is Absolute Vinyl Pools rated?
+
+5.0 out of 5 on Google, from 21 reviews, as of December 2026.
+
+### How long does a vinyl liner last?
+
+Often 10 years or so. Sun, strong chemicals and claws all shorten that.
+
+### Is my pool leaking or just evaporating?
+
+Set a bucket of water on the step for a day. If the pool drops more than the bucket, it’s likely a leak.

@@ -1,0 +1,53 @@
+# Brothers Appliance Service
+
+> Appliance repair service in Broken Arrow, Oklahoma. Phone (918) 355-4545. Rated 4.5 out of 5 on Google from 70 reviews (December 2026).
+
+This is a sample website design, not the official website of Brothers Appliance Service. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Brothers Appliance Service
+- Type: Appliance repair service
+- Area: Broken Arrow, Oklahoma and nearby
+- Phone: (918) 355-4545
+- Services: Ovens and stoves; Refrigerators; Washers and dryers; Dishwashers
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Quick check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Ovens and stoves: Burners that won’t light, ovens that run cold and doors that won’t seal.
+- Refrigerators: Warm shelves, puddles, frost and noisy fans tracked to the part at fault.
+- Washers and dryers: Washers that won’t drain or spin, and dryers that run without heat.
+- Dishwashers: Dirty dishes, standing water and leaks under the door.
+
+## Questions and answers
+
+### What does Brothers Appliance Service do?
+
+Brothers Appliance Service is an appliance repair service in Broken Arrow, Oklahoma. Services: ovens and stoves; refrigerators; washers and dryers; dishwashers.
+
+### Where is Brothers Appliance Service?
+
+Brothers Appliance Service serves Broken Arrow, Oklahoma and nearby. Call (918) 355-4545 to ask about your address.
+
+### How do I get a quote from Brothers Appliance Service?
+
+Call (918) 355-4545. Say what you need and where, and ask for a price.
+
+### How is Brothers Appliance Service rated?
+
+4.5 out of 5 on Google, from 70 reviews, as of December 2026.
+
+### Where do I find the model number?
+
+Often inside the door or lid frame, behind a drawer or on the back. A photo of the label helps a lot.
+
+### Is it worth repairing?
+
+If it’s under about half its usual life and one part has failed, often yes. Ask for the price of both choices.

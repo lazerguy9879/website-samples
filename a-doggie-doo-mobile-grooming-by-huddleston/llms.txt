@@ -1,0 +1,53 @@
+# A Doggie Doo Mobile Grooming by Huddleston
+
+> Mobile dog groomer in Tulsa, Oklahoma. Phone (539) 222-7740. Rated 4.8 out of 5 on Google from 99 reviews (December 2026).
+
+This is a sample website design, not the official website of A Doggie Doo Mobile Grooming by Huddleston. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: A Doggie Doo Mobile Grooming by Huddleston
+- Type: Mobile dog groomer
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (539) 222-7740
+- Services: Mobile baths; Mobile haircuts; Nail trims; Older and nervous dogs
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Season guide)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Mobile baths: A full wash and dry, done outside your home. No car ride needed.
+- Mobile haircuts: Clipped, brushed and tidied a few steps from your front door.
+- Nail trims: Nails taken back a little at a time, so walking stays comfortable.
+- Older and nervous dogs: Extra time and shorter sessions for dogs who find grooming hard.
+
+## Questions and answers
+
+### What does A Doggie Doo Mobile Grooming by Huddleston do?
+
+A Doggie Doo Mobile Grooming by Huddleston is a mobile dog groomer in Tulsa, Oklahoma. Services: mobile baths; mobile haircuts; nail trims; older and nervous dogs.
+
+### Where is A Doggie Doo Mobile Grooming by Huddleston?
+
+A Doggie Doo Mobile Grooming by Huddleston serves Tulsa, Oklahoma and nearby. Call (539) 222-7740 to ask about your address.
+
+### How do I get a quote from A Doggie Doo Mobile Grooming by Huddleston?
+
+Call (539) 222-7740. Say what you need and where, and ask for a price.
+
+### How is A Doggie Doo Mobile Grooming by Huddleston rated?
+
+4.8 out of 5 on Google, from 99 reviews, as of December 2026.
+
+### Where does mobile grooming happen?
+
+Usually in the groomer’s van outside your home. Ask what space it needs to park.
+
+### My dog hates baths. What helps?
+
+Warm water, a mat to stand on and a calm voice. Tell the groomer, so extra time can be set aside.

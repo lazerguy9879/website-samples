@@ -1,0 +1,53 @@
+# Tallent Electrical Services
+
+> Electrician in Tulsa, Oklahoma. Phone (918) 697-6304. Rated 5.0 out of 5 on Google from 29 reviews (December 2026).
+
+This is a sample website design, not the official website of Tallent Electrical Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Tallent Electrical Services
+- Type: Electrician
+- Address: 3606 E 69th Pl, Tulsa, OK
+- Phone: (918) 697-6304
+- Services: Outlets and switches; Breaker panels; Lighting; Wiring repairs
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Light tester)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Outlets and switches: Dead, loose or warm outlets replaced, and new ones added where you need them.
+- Breaker panels: Panels that trip, hum or have run out of room, repaired or replaced.
+- Lighting: Fixtures, dimmers and outdoor lights hung, wired and tested.
+- Wiring repairs: Damaged, worn or unsafe wiring traced and put right.
+
+## Questions and answers
+
+### What does Tallent Electrical Services do?
+
+Tallent Electrical Services is an electrician in Tulsa, Oklahoma. Services: outlets and switches; breaker panels; lighting; wiring repairs.
+
+### Where is Tallent Electrical Services?
+
+3606 E 69th Pl, Tulsa, OK.
+
+### How do I get a quote from Tallent Electrical Services?
+
+Call (918) 697-6304. Say what you need and where, and ask for a price.
+
+### How is Tallent Electrical Services rated?
+
+5.0 out of 5 on Google, from 29 reviews, as of December 2026.
+
+### My breaker keeps tripping. Can I just reset it?
+
+Once is fine. If it trips again, leave it off. It’s doing its job, and something on that circuit needs a look.
+
+### When is it an emergency?
+
+Burning smells, scorch marks, buzzing or a warm outlet. Switch off that breaker if it’s safe, and call.

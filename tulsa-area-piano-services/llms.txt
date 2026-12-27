@@ -1,0 +1,53 @@
+# Tulsa Area Piano Services
+
+> Piano service in Tulsa, Oklahoma. Phone (918) 510-0549. Rated 4.7 out of 5 on Google from 33 reviews (December 2026).
+
+This is a sample website design, not the official website of Tulsa Area Piano Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Tulsa Area Piano Services
+- Type: Piano service
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 510-0549
+- Services: Piano tuning; Piano repairs; Touch and action work; Checks before you buy
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Hear the difference)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Piano tuning: Every string brought back to pitch, and each one checked against the rest.
+- Piano repairs: Sticking keys, broken strings and pedals that squeak or do nothing.
+- Touch and action work: The moving parts behind the keys adjusted so each note answers evenly.
+- Checks before you buy: A look at the pin block, soundboard and action before any money changes hands.
+
+## Questions and answers
+
+### What does Tulsa Area Piano Services do?
+
+Tulsa Area Piano Services is a piano service in Tulsa, Oklahoma. Services: piano tuning; piano repairs; touch and action work; checks before you buy.
+
+### Where is Tulsa Area Piano Services?
+
+Tulsa Area Piano Services serves Tulsa, Oklahoma and nearby. Call (918) 510-0549 to ask about your address.
+
+### How do I get a quote from Tulsa Area Piano Services?
+
+Call (918) 510-0549. Say what you need and where, and ask for a price.
+
+### How is Tulsa Area Piano Services rated?
+
+4.7 out of 5 on Google, from 33 reviews, as of December 2026.
+
+### How often should a piano be tuned?
+
+Once or twice a year suits most homes. Oklahoma’s swings in humidity pull strings out of tune.
+
+### Where should a piano stand?
+
+On an inside wall if you can, away from vents, fireplaces and direct sun.

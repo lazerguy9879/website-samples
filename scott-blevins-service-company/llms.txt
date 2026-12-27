@@ -1,0 +1,53 @@
+# Scott Blevins Service Company
+
+> Heating and air conditioning company in Broken Arrow, Oklahoma. Phone (918) 949-7200. Rated 5.0 out of 5 on Google from 12 reviews (December 2026).
+
+This is a sample website design, not the official website of Scott Blevins Service Company. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Scott Blevins Service Company
+- Type: Heating and air conditioning company
+- Address: 2228 W Vancouver St, Broken Arrow, OK
+- Phone: (918) 949-7200
+- Services: Air conditioning; Heating; Ducts and airflow; Seasonal tune-ups
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Season guide)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Air conditioning: Units that blow warm, freeze up or run all day.
+- Heating: Furnaces and heat pumps that won’t start, won’t stop or don’t keep up.
+- Ducts and airflow: Weak vents, hot rooms and leaky ducts tracked down and balanced.
+- Seasonal tune-ups: Coils, filters, drains and controls checked before the weather turns.
+
+## Questions and answers
+
+### What does Scott Blevins Service Company do?
+
+Scott Blevins Service Company is a heating and air conditioning company in Broken Arrow, Oklahoma. Services: air conditioning; heating; ducts and airflow; seasonal tune-ups.
+
+### Where is Scott Blevins Service Company?
+
+2228 W Vancouver St, Broken Arrow, OK.
+
+### How do I get a quote from Scott Blevins Service Company?
+
+Call (918) 949-7200. Say what you need and where, and ask for a price.
+
+### How is Scott Blevins Service Company rated?
+
+5.0 out of 5 on Google, from 12 reviews, as of December 2026.
+
+### How often should I change the filter?
+
+Every one to three months. Pets, dust and long hot summers mean sooner.
+
+### Why is there ice on my AC?
+
+Low airflow or low refrigerant. Turn cooling off, run only the fan, and call.

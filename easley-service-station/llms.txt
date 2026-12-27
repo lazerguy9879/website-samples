@@ -1,0 +1,53 @@
+# Easley Service Station
+
+> Auto repair shop in Broken Arrow, Oklahoma. Phone (918) 251-7212. Rated 4.8 out of 5 on Google from 205 reviews (December 2026).
+
+This is a sample website design, not the official website of Easley Service Station. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Easley Service Station
+- Type: Auto repair shop
+- Address: 121 E Kenosha St #1914, Broken Arrow, OK
+- Phone: (918) 251-7212
+- Services: Brakes; Diagnostics; Engine repair; Routine maintenance
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Tread check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Brakes: Pads, rotors, calipers and fluid checked, with worn parts replaced.
+- Diagnostics: Codes read and tested to find the cause, before any parts are bought.
+- Engine repair: Misfires, leaks, noises and loss of power tracked down and fixed.
+- Routine maintenance: Oil, filters, fluids, belts and plugs, done by the mileage.
+
+## Questions and answers
+
+### What does Easley Service Station do?
+
+Easley Service Station is an auto repair shop in Broken Arrow, Oklahoma. Services: brakes; diagnostics; engine repair; routine maintenance.
+
+### Where is Easley Service Station?
+
+121 E Kenosha St #1914, Broken Arrow, OK.
+
+### How do I get a quote from Easley Service Station?
+
+Call (918) 251-7212. Say what you need and where, and ask for a price.
+
+### How is Easley Service Station rated?
+
+4.8 out of 5 on Google, from 205 reviews, as of December 2026.
+
+### Is it safe to drive with the check engine light on?
+
+If it’s steady and the car drives normally, book it in soon. If it’s flashing, stop driving and call.
+
+### What should I have ready when I call?
+
+The year, make, model and mileage, and what you noticed first.

@@ -1,0 +1,53 @@
+# Klean Out Kingz Junk Removal
+
+> Junk removal company in Tulsa, Oklahoma. Phone (918) 777-0001. Rated 5.0 out of 5 on Google from 12 reviews (December 2026).
+
+This is a sample website design, not the official website of Klean Out Kingz Junk Removal. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Klean Out Kingz Junk Removal
+- Type: Junk removal company
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 777-0001
+- Services: Furniture and mattresses; Garage clear-outs; Yard debris; Appliances and scrap
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Fill the truck)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Furniture and mattresses: Sofas, beds and dressers carried out and hauled off.
+- Garage clear-outs: Years of “I’ll sort it later” loaded up in one go.
+- Yard debris: Branches, old fencing and broken pots cleared away.
+- Appliances and scrap: Dead fridges, washers, water heaters and metal taken off your hands.
+
+## Questions and answers
+
+### What does Klean Out Kingz Junk Removal do?
+
+Klean Out Kingz Junk Removal is a junk removal company in Tulsa, Oklahoma. Services: furniture and mattresses; garage clear-outs; yard debris; appliances and scrap.
+
+### Where is Klean Out Kingz Junk Removal?
+
+Klean Out Kingz Junk Removal serves Tulsa, Oklahoma and nearby. Call (918) 777-0001 to ask about your address.
+
+### How do I get a quote from Klean Out Kingz Junk Removal?
+
+Call (918) 777-0001. Say what you need and where, and ask for a price.
+
+### How is Klean Out Kingz Junk Removal rated?
+
+5.0 out of 5 on Google, from 12 reviews, as of December 2026.
+
+### What can’t go on the truck?
+
+Paint, chemicals, oil and batteries usually need special handling. Ask before you book.
+
+### Do I need to drag it outside?
+
+Ask when you call. Clear a path either way, and mark anything that’s staying.

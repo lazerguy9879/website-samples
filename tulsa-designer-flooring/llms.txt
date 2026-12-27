@@ -1,0 +1,53 @@
+# Tulsa Designer Flooring
+
+> Flooring contractor in Tulsa, Oklahoma. Phone (918) 902-1905. Rated 5.0 out of 5 on Google from 29 reviews (December 2026).
+
+This is a sample website design, not the official website of Tulsa Designer Flooring. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Tulsa Designer Flooring
+- Type: Flooring contractor
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 902-1905
+- Services: Help choosing a floor; Hardwood installation; Laminate and vinyl plank; Tile floors
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Room designer)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Help choosing a floor: Samples, colors and materials compared for how each room is really used.
+- Hardwood installation: Boards left to settle, laid out for looks, then fixed and trimmed at the edges.
+- Laminate and vinyl plank: Click-together floors laid over a flat, dry base.
+- Tile floors: A flat base, a planned layout and even joints from wall to wall.
+
+## Questions and answers
+
+### What does Tulsa Designer Flooring do?
+
+Tulsa Designer Flooring is a flooring contractor in Tulsa, Oklahoma. Services: help choosing a floor; hardwood installation; laminate and vinyl plank; tile floors.
+
+### Where is Tulsa Designer Flooring?
+
+Tulsa Designer Flooring serves Tulsa, Oklahoma and nearby. Call (918) 902-1905 to ask about your address.
+
+### How do I get a quote from Tulsa Designer Flooring?
+
+Call (918) 902-1905. Say what you need and where, and ask for a price.
+
+### How is Tulsa Designer Flooring rated?
+
+5.0 out of 5 on Google, from 29 reviews, as of December 2026.
+
+### How long before I can walk on it?
+
+It depends on the floor. Click-together planks are ready right away. Fresh finish on wood needs at least a day in socks, longer for furniture.
+
+### Why do boards sit in the house first?
+
+Wood swells and shrinks with the air. A few days indoors lets it settle before it’s fixed down.

@@ -1,0 +1,53 @@
+# Overhead Door World
+
+> Garage door company in Tulsa, Oklahoma. Phone (918) 992-7672. Rated 4.9 out of 5 on Google from 30 reviews (December 2026).
+
+This is a sample website design, not the official website of Overhead Door World. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Overhead Door World
+- Type: Garage door company
+- Address: 4791 S Braden Ave, Tulsa, OK
+- Phone: (918) 992-7672
+- Services: Garage door repair; Springs and cables; Openers and remotes; New garage doors
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Try a color)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Garage door repair: Doors that stick, jerk, stop halfway or come off the track.
+- Springs and cables: Broken springs and frayed cables replaced. They hold a lot of force, so leave them alone.
+- Openers and remotes: Motors, sensors, keypads and remotes repaired, replaced or set up.
+- New garage doors: Measured, fitted and balanced, in a style that suits the front of the house.
+
+## Questions and answers
+
+### What does Overhead Door World do?
+
+Overhead Door World is a garage door company in Tulsa, Oklahoma. Services: garage door repair; springs and cables; openers and remotes; new garage doors.
+
+### Where is Overhead Door World?
+
+4791 S Braden Ave, Tulsa, OK.
+
+### How do I get a quote from Overhead Door World?
+
+Call (918) 992-7672. Say what you need and where, and ask for a price.
+
+### How is Overhead Door World rated?
+
+4.9 out of 5 on Google, from 30 reviews, as of December 2026.
+
+### My spring broke. Can I still open the door?
+
+Best not to. Without the spring the door is very heavy, and it can drop.
+
+### Why does the door go back up on its own?
+
+Often the small sensors near the floor are dirty or bumped. Wipe them and check that both lights are steady.

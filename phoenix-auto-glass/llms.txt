@@ -1,0 +1,53 @@
+# Phoenix Auto Glass
+
+> Auto glass company in Tulsa, Oklahoma. Phone (918) 330-1310. Rated 5.0 out of 5 on Google from 179 reviews (December 2026).
+
+This is a sample website design, not the official website of Phoenix Auto Glass. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Phoenix Auto Glass
+- Type: Auto glass company
+- Address: 3805 S 79th E Ave Suite B, Tulsa, OK
+- Phone: (918) 330-1310
+- Services: Windshield replacement; Door and side glass; Back glass; Chip repair
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Glass check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Windshield replacement: The old glass cut out, the frame cleaned and new glass bonded in.
+- Door and side glass: Broken side windows replaced and the crumbs vacuumed out of the door.
+- Back glass: Rear windows, with their heater lines and wipers, replaced.
+- Chip repair: Clear resin pushed into a chip to help stop it spreading.
+
+## Questions and answers
+
+### What does Phoenix Auto Glass do?
+
+Phoenix Auto Glass is an auto glass company in Tulsa, Oklahoma. Services: windshield replacement; door and side glass; back glass; chip repair.
+
+### Where is Phoenix Auto Glass?
+
+3805 S 79th E Ave Suite B, Tulsa, OK.
+
+### How do I get a quote from Phoenix Auto Glass?
+
+Call (918) 330-1310. Say what you need and where, and ask for a price.
+
+### How is Phoenix Auto Glass rated?
+
+5.0 out of 5 on Google, from 179 reviews, as of December 2026.
+
+### Can this chip be repaired?
+
+Often, if it’s smaller than a quarter and away from the edge. Chips right in the driver’s view may need new glass.
+
+### What should I do until it’s seen?
+
+Put clear tape over it to keep dirt out, and avoid blasting it with heat or cold air.

@@ -1,0 +1,53 @@
+# Jack Of All Trades
+
+> Trailer repair shop in Tulsa, Oklahoma. Phone (918) 864-4083. Rated 4.8 out of 5 on Google from 49 reviews (December 2026).
+
+This is a sample website design, not the official website of Jack Of All Trades. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Jack Of All Trades
+- Type: Trailer repair shop
+- Address: 1518 N 75th E Ave, Tulsa, OK
+- Phone: (918) 864-4083
+- Services: Trailer repair; Wheel bearings and tires; Trailer lights and wiring; Floors and frames
+
+## Pages
+
+- [Home](index.html): Overview, Google rating and an interactive guide (Road check)
+- [Services](services.html): What each service covers and what to mention when calling
+- [Questions](questions.html): Location, quotes, rating and general advice
+- [Quote](quote.html): Phone number and quote request form
+
+## Services
+
+- Trailer repair: Bent tongues, broken welds, bad jacks and worn couplers put right.
+- Wheel bearings and tires: Hubs cleaned and greased, worn bearings and tires replaced.
+- Trailer lights and wiring: Dead, dim and mixed-up lights traced from the plug back.
+- Floors and frames: Rotten boards and rusted cross-members cut out and replaced.
+
+## Questions and answers
+
+### What does Jack Of All Trades do?
+
+Jack Of All Trades is a trailer repair shop in Tulsa, Oklahoma. Services: trailer repair; wheel bearings and tires; trailer lights and wiring; floors and frames.
+
+### Where is Jack Of All Trades?
+
+1518 N 75th E Ave, Tulsa, OK.
+
+### How do I get a quote from Jack Of All Trades?
+
+Call (918) 864-4083. Say what you need and where, and ask for a price.
+
+### How is Jack Of All Trades rated?
+
+4.8 out of 5 on Google, from 49 reviews, as of December 2026.
+
+### How often should bearings be greased?
+
+Once a year or every 12,000 miles is a common guide. Boat trailers need it more often.
+
+### Why do my lights work on one side only?
+
+Start with the ground wire and the plug. Those two cause a lot of trailer light trouble.
