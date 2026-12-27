@@ -1,0 +1,38 @@
+# King Covers Custom Auto Interiors
+
+> Upholstery shop in Tulsa, Oklahoma. Phone (918) 835-8244. Rated 4.5 out of 5 on Google from 26 reviews (December 2026).
+
+This is a sample website design, not the official website of King Covers Custom Auto Interiors. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: King Covers Custom Auto Interiors
+- Type: Upholstery shop
+- Address: 4430 S 74th E Ave, Tulsa, OK
+- Phone: (918) 835-8244
+- Services: Custom seat covers; Headliners; Door panels; Full interiors
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does King Covers Custom Auto Interiors do?
+
+King Covers Custom Auto Interiors is an upholstery shop in Tulsa, Oklahoma. Services: custom seat covers; headliners; door panels; full interiors.
+
+### Where is King Covers Custom Auto Interiors?
+
+4430 S 74th E Ave, Tulsa, OK.
+
+### How do I get a quote from King Covers Custom Auto Interiors?
+
+Call (918) 835-8244. Say what you need and where, and ask for a price.
+
+### How is King Covers Custom Auto Interiors rated?
+
+4.5 out of 5 on Google, from 26 reviews, as of December 2026.

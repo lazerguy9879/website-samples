@@ -1,0 +1,38 @@
+# Abbott Luxury Automotive Repair
+
+> Auto repair shop in Tulsa, Oklahoma. Phone (918) 806-5588. Rated 4.8 out of 5 on Google from 189 reviews (December 2026).
+
+This is a sample website design, not the official website of Abbott Luxury Automotive Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Abbott Luxury Automotive Repair
+- Type: Auto repair shop
+- Address: 8118 E 44th St, Tulsa, OK
+- Phone: (918) 806-5588
+- Services: Diagnostics; Scheduled service; Brakes and suspension; Engine repair
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Abbott Luxury Automotive Repair do?
+
+Abbott Luxury Automotive Repair is an auto repair shop in Tulsa, Oklahoma. Services: diagnostics; scheduled service; brakes and suspension; engine repair.
+
+### Where is Abbott Luxury Automotive Repair?
+
+8118 E 44th St, Tulsa, OK.
+
+### How do I get a quote from Abbott Luxury Automotive Repair?
+
+Call (918) 806-5588. Say what you need and where, and ask for a price.
+
+### How is Abbott Luxury Automotive Repair rated?
+
+4.8 out of 5 on Google, from 189 reviews, as of December 2026.

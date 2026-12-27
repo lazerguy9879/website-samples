@@ -1,0 +1,38 @@
+# 5 Star Lawn Mowing Services
+
+> Lawn care and landscaping company in Tulsa, Oklahoma. Phone (918) 600-8662. Rated 4.9 out of 5 on Google from 27 reviews (December 2026).
+
+This is a sample website design, not the official website of 5 Star Lawn Mowing Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: 5 Star Lawn Mowing Services
+- Type: Lawn care and landscaping company
+- Address: 4635 S 102nd E Ave, Tulsa, OK
+- Phone: (918) 600-8662
+- Services: Weekly mowing; Edging and trimming; Beds and mulch; Seasonal clean-ups
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does 5 Star Lawn Mowing Services do?
+
+5 Star Lawn Mowing Services is a lawn care and landscaping company in Tulsa, Oklahoma. Services: weekly mowing; edging and trimming; beds and mulch; seasonal clean-ups.
+
+### Where is 5 Star Lawn Mowing Services?
+
+4635 S 102nd E Ave, Tulsa, OK.
+
+### How do I get a quote from 5 Star Lawn Mowing Services?
+
+Call (918) 600-8662. Say what you need and where, and ask for a price.
+
+### How is 5 Star Lawn Mowing Services rated?
+
+4.9 out of 5 on Google, from 27 reviews, as of December 2026.

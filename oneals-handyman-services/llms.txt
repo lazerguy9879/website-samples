@@ -1,0 +1,38 @@
+# O’Neal’s Handyman Services
+
+> Handyman service in Tulsa, Oklahoma. Phone (918) 500-6985. Rated 4.7 out of 5 on Google from 13 reviews (December 2026).
+
+This is a sample website design, not the official website of O’Neal’s Handyman Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: O’Neal’s Handyman Services
+- Type: Handyman service
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 500-6985
+- Services: Doors and locks; Drywall and paint; Fixtures and shelves; General repairs
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does O’Neal’s Handyman Services do?
+
+O’Neal’s Handyman Services is a handyman service in Tulsa, Oklahoma. Services: doors and locks; drywall and paint; fixtures and shelves; general repairs.
+
+### Where is O’Neal’s Handyman Services?
+
+O’Neal’s Handyman Services serves Tulsa, Oklahoma and nearby. Call (918) 500-6985 to ask about your address.
+
+### How do I get a quote from O’Neal’s Handyman Services?
+
+Call (918) 500-6985. Say what you need and where, and ask for a price.
+
+### How is O’Neal’s Handyman Services rated?
+
+4.7 out of 5 on Google, from 13 reviews, as of December 2026.

@@ -1,0 +1,38 @@
+# Three Bros Painting Services
+
+> Painting company in Tulsa, Oklahoma. Phone (918) 951-3427. Rated 5.0 out of 5 on Google from 14 reviews (December 2026).
+
+This is a sample website design, not the official website of Three Bros Painting Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Three Bros Painting Services
+- Type: Painting company
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 951-3427
+- Services: Interior painting; Exterior painting; Trim and doors; Prep and repairs
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Three Bros Painting Services do?
+
+Three Bros Painting Services is a painting company in Tulsa, Oklahoma. Services: interior painting; exterior painting; trim and doors; prep and repairs.
+
+### Where is Three Bros Painting Services?
+
+Three Bros Painting Services serves Tulsa, Oklahoma and nearby. Call (918) 951-3427 to ask about your address.
+
+### How do I get a quote from Three Bros Painting Services?
+
+Call (918) 951-3427. Say what you need and where, and ask for a price.
+
+### How is Three Bros Painting Services rated?
+
+5.0 out of 5 on Google, from 14 reviews, as of December 2026.

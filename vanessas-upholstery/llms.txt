@@ -1,0 +1,38 @@
+# Vanessa’s Upholstery
+
+> Upholstery shop in Tulsa, Oklahoma. Phone (918) 835-1190. Rated 4.6 out of 5 on Google from 67 reviews (December 2026).
+
+This is a sample website design, not the official website of Vanessa’s Upholstery. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Vanessa’s Upholstery
+- Type: Upholstery shop
+- Address: 7408 E 11th St, Tulsa, OK
+- Phone: (918) 835-1190
+- Services: Recovering; Foam and cushions; Seam and tear repair; Custom fabric
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Vanessa’s Upholstery do?
+
+Vanessa’s Upholstery is an upholstery shop in Tulsa, Oklahoma. Services: recovering; foam and cushions; seam and tear repair; custom fabric.
+
+### Where is Vanessa’s Upholstery?
+
+7408 E 11th St, Tulsa, OK.
+
+### How do I get a quote from Vanessa’s Upholstery?
+
+Call (918) 835-1190. Say what you need and where, and ask for a price.
+
+### How is Vanessa’s Upholstery rated?
+
+4.6 out of 5 on Google, from 67 reviews, as of December 2026.

@@ -1,0 +1,38 @@
+# Sooner Site Services
+
+> Property maintenance company in Tulsa, Oklahoma. Phone (918) 284-1197. Rated 5.0 out of 5 on Google from 6 reviews (December 2026).
+
+This is a sample website design, not the official website of Sooner Site Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Sooner Site Services
+- Type: Property maintenance company
+- Address: 5634 S 122nd E Ave, Tulsa, OK
+- Phone: (918) 284-1197
+- Services: Pressure washing; Asphalt work; Parking lot upkeep; Exterior maintenance
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Sooner Site Services do?
+
+Sooner Site Services is a property maintenance company in Tulsa, Oklahoma. Services: pressure washing; asphalt work; parking lot upkeep; exterior maintenance.
+
+### Where is Sooner Site Services?
+
+5634 S 122nd E Ave, Tulsa, OK.
+
+### How do I get a quote from Sooner Site Services?
+
+Call (918) 284-1197. Say what you need and where, and ask for a price.
+
+### How is Sooner Site Services rated?
+
+5.0 out of 5 on Google, from 6 reviews, as of December 2026.

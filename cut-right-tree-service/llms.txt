@@ -1,0 +1,38 @@
+# Cut Right Tree Service
+
+> Tree service in Tulsa, Oklahoma. Phone (918) 951-9914. Rated 4.6 out of 5 on Google from 10 reviews (December 2026).
+
+This is a sample website design, not the official website of Cut Right Tree Service. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Cut Right Tree Service
+- Type: Tree service
+- Address: 6539 E 31st St Ste 125, Tulsa, OK
+- Phone: (918) 951-9914
+- Services: Trimming and pruning; Tree removal; Storm clean-up; Stump work
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Cut Right Tree Service do?
+
+Cut Right Tree Service is a tree service in Tulsa, Oklahoma. Services: trimming and pruning; tree removal; storm clean-up; stump work.
+
+### Where is Cut Right Tree Service?
+
+6539 E 31st St Ste 125, Tulsa, OK.
+
+### How do I get a quote from Cut Right Tree Service?
+
+Call (918) 951-9914. Say what you need and where, and ask for a price.
+
+### How is Cut Right Tree Service rated?
+
+4.6 out of 5 on Google, from 10 reviews, as of December 2026.

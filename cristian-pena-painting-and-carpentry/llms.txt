@@ -1,0 +1,38 @@
+# Cristian Peña Painting and Carpentry
+
+> Painting company in Tulsa, Oklahoma. Phone (918) 954-3790. Rated 5.0 out of 5 on Google from 16 reviews (December 2026).
+
+This is a sample website design, not the official website of Cristian Peña Painting and Carpentry. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Cristian Peña Painting and Carpentry
+- Type: Painting company
+- Address: 1286 S 105th E Ave, Tulsa, OK
+- Phone: (918) 954-3790
+- Services: Interior painting; Exterior painting; Trim carpentry; Wood repairs
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Cristian Peña Painting and Carpentry do?
+
+Cristian Peña Painting and Carpentry is a painting company in Tulsa, Oklahoma. Services: interior painting; exterior painting; trim carpentry; wood repairs.
+
+### Where is Cristian Peña Painting and Carpentry?
+
+1286 S 105th E Ave, Tulsa, OK.
+
+### How do I get a quote from Cristian Peña Painting and Carpentry?
+
+Call (918) 954-3790. Say what you need and where, and ask for a price.
+
+### How is Cristian Peña Painting and Carpentry rated?
+
+5.0 out of 5 on Google, from 16 reviews, as of December 2026.

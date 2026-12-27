@@ -1,0 +1,38 @@
+# Sweaty Shirts Landscaping
+
+> Lawn care and landscaping company in Jenks, Oklahoma. Phone (918) 760-0590. Rated 5.0 out of 5 on Google from 146 reviews (December 2026).
+
+This is a sample website design, not the official website of Sweaty Shirts Landscaping. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Sweaty Shirts Landscaping
+- Type: Lawn care and landscaping company
+- Address: 11917 S Cedar Ave, Jenks, OK
+- Phone: (918) 760-0590
+- Services: Weekly mowing; Edging and trimming; Beds and mulch; Seasonal clean-ups
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Sweaty Shirts Landscaping do?
+
+Sweaty Shirts Landscaping is a lawn care and landscaping company in Jenks, Oklahoma. Services: weekly mowing; edging and trimming; beds and mulch; seasonal clean-ups.
+
+### Where is Sweaty Shirts Landscaping?
+
+11917 S Cedar Ave, Jenks, OK.
+
+### How do I get a quote from Sweaty Shirts Landscaping?
+
+Call (918) 760-0590. Say what you need and where, and ask for a price.
+
+### How is Sweaty Shirts Landscaping rated?
+
+5.0 out of 5 on Google, from 146 reviews, as of December 2026.

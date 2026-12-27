@@ -1,0 +1,38 @@
+# Peralta Bros Paintworks
+
+> Painting company in Tulsa, Oklahoma. Phone (918) 727-2767. Rated 5.0 out of 5 on Google from 19 reviews (December 2026).
+
+This is a sample website design, not the official website of Peralta Bros Paintworks. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Peralta Bros Paintworks
+- Type: Painting company
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 727-2767
+- Services: Interior painting; Exterior painting; Trim and doors; Prep and repairs
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Peralta Bros Paintworks do?
+
+Peralta Bros Paintworks is a painting company in Tulsa, Oklahoma. Services: interior painting; exterior painting; trim and doors; prep and repairs.
+
+### Where is Peralta Bros Paintworks?
+
+Peralta Bros Paintworks serves Tulsa, Oklahoma and nearby. Call (918) 727-2767 to ask about your address.
+
+### How do I get a quote from Peralta Bros Paintworks?
+
+Call (918) 727-2767. Say what you need and where, and ask for a price.
+
+### How is Peralta Bros Paintworks rated?
+
+5.0 out of 5 on Google, from 19 reviews, as of December 2026.

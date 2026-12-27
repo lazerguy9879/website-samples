@@ -1,0 +1,38 @@
+# Maid By Design
+
+> Cleaning company in Tulsa, Oklahoma. Phone (918) 872-7351. Rated 4.5 out of 5 on Google from 22 reviews (December 2026).
+
+This is a sample website design, not the official website of Maid By Design. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Maid By Design
+- Type: Cleaning company
+- Address: 9718 E 55th Pl, Tulsa, OK
+- Phone: (918) 872-7351
+- Services: Regular cleaning; Deep cleaning; Move in, move out; Kitchens and baths
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Maid By Design do?
+
+Maid By Design is a cleaning company in Tulsa, Oklahoma. Services: regular cleaning; deep cleaning; move in, move out; kitchens and baths.
+
+### Where is Maid By Design?
+
+9718 E 55th Pl, Tulsa, OK.
+
+### How do I get a quote from Maid By Design?
+
+Call (918) 872-7351. Say what you need and where, and ask for a price.
+
+### How is Maid By Design rated?
+
+4.5 out of 5 on Google, from 22 reviews, as of December 2026.

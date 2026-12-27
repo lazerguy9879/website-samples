@@ -1,0 +1,38 @@
+# Custom Cuts Tree Care
+
+> Tree service in Tulsa, Oklahoma. Phone (918) 279-0137. Rated 5.0 out of 5 on Google from 13 reviews (December 2026).
+
+This is a sample website design, not the official website of Custom Cuts Tree Care. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Custom Cuts Tree Care
+- Type: Tree service
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 279-0137
+- Services: Trimming and pruning; Tree removal; Storm clean-up; Stump work
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Custom Cuts Tree Care do?
+
+Custom Cuts Tree Care is a tree service in Tulsa, Oklahoma. Services: trimming and pruning; tree removal; storm clean-up; stump work.
+
+### Where is Custom Cuts Tree Care?
+
+Custom Cuts Tree Care serves Tulsa, Oklahoma and nearby. Call (918) 279-0137 to ask about your address.
+
+### How do I get a quote from Custom Cuts Tree Care?
+
+Call (918) 279-0137. Say what you need and where, and ask for a price.
+
+### How is Custom Cuts Tree Care rated?
+
+5.0 out of 5 on Google, from 13 reviews, as of December 2026.

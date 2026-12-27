@@ -1,0 +1,38 @@
+# Service Cars Repair
+
+> Auto repair shop in Tulsa, Oklahoma. Phone (918) 291-9974. Rated 4.7 out of 5 on Google from 29 reviews (December 2026).
+
+This is a sample website design, not the official website of Service Cars Repair. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Service Cars Repair
+- Type: Auto repair shop
+- Address: 7902 E 15th St, Tulsa, OK
+- Phone: (918) 291-9974
+- Services: Brakes; Diagnostics; Engine repair; Routine maintenance
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Service Cars Repair do?
+
+Service Cars Repair is an auto repair shop in Tulsa, Oklahoma. Services: brakes; diagnostics; engine repair; routine maintenance.
+
+### Where is Service Cars Repair?
+
+7902 E 15th St, Tulsa, OK.
+
+### How do I get a quote from Service Cars Repair?
+
+Call (918) 291-9974. Say what you need and where, and ask for a price.
+
+### How is Service Cars Repair rated?
+
+4.7 out of 5 on Google, from 29 reviews, as of December 2026.

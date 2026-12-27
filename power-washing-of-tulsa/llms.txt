@@ -1,0 +1,38 @@
+# Power Washing of Tulsa
+
+> Pressure washing company in Tulsa, Oklahoma. Phone (918) 998-9005. Rated 5.0 out of 5 on Google from 21 reviews (December 2026).
+
+This is a sample website design, not the official website of Power Washing of Tulsa. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Power Washing of Tulsa
+- Type: Pressure washing company
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (918) 998-9005
+- Services: House washing; Roof cleaning; Driveways and sidewalks; Patios and pool decks
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Power Washing of Tulsa do?
+
+Power Washing of Tulsa is a pressure washing company in Tulsa, Oklahoma. Services: house washing; roof cleaning; driveways and sidewalks; patios and pool decks.
+
+### Where is Power Washing of Tulsa?
+
+Power Washing of Tulsa serves Tulsa, Oklahoma and nearby. Call (918) 998-9005 to ask about your address.
+
+### How do I get a quote from Power Washing of Tulsa?
+
+Call (918) 998-9005. Say what you need and where, and ask for a price.
+
+### How is Power Washing of Tulsa rated?
+
+5.0 out of 5 on Google, from 21 reviews, as of December 2026.

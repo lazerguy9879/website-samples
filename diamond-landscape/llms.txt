@@ -1,0 +1,38 @@
+# Diamond Landscape
+
+> Lawn care and landscaping company in Broken Arrow, Oklahoma. Phone (918) 370-6339. Rated 5.0 out of 5 on Google from 13 reviews (December 2026).
+
+This is a sample website design, not the official website of Diamond Landscape. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Diamond Landscape
+- Type: Lawn care and landscaping company
+- Address: 19908 E 36th St S, Broken Arrow, OK
+- Phone: (918) 370-6339
+- Services: Weekly mowing; Edging and trimming; Beds and mulch; Seasonal clean-ups
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Diamond Landscape do?
+
+Diamond Landscape is a lawn care and landscaping company in Broken Arrow, Oklahoma. Services: weekly mowing; edging and trimming; beds and mulch; seasonal clean-ups.
+
+### Where is Diamond Landscape?
+
+19908 E 36th St S, Broken Arrow, OK.
+
+### How do I get a quote from Diamond Landscape?
+
+Call (918) 370-6339. Say what you need and where, and ask for a price.
+
+### How is Diamond Landscape rated?
+
+5.0 out of 5 on Google, from 13 reviews, as of December 2026.

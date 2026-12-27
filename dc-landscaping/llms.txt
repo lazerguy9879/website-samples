@@ -1,0 +1,38 @@
+# DC Landscaping
+
+> Lawn care and landscaping company in Tulsa, Oklahoma. Phone (539) 325-8192. Rated 4.7 out of 5 on Google from 14 reviews (December 2026).
+
+This is a sample website design, not the official website of DC Landscaping. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: DC Landscaping
+- Type: Lawn care and landscaping company
+- Area: Tulsa, Oklahoma and nearby
+- Phone: (539) 325-8192
+- Services: Weekly mowing; Edging and trimming; Beds and mulch; Seasonal clean-ups
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does DC Landscaping do?
+
+DC Landscaping is a lawn care and landscaping company in Tulsa, Oklahoma. Services: weekly mowing; edging and trimming; beds and mulch; seasonal clean-ups.
+
+### Where is DC Landscaping?
+
+DC Landscaping serves Tulsa, Oklahoma and nearby. Call (539) 325-8192 to ask about your address.
+
+### How do I get a quote from DC Landscaping?
+
+Call (539) 325-8192. Say what you need and where, and ask for a price.
+
+### How is DC Landscaping rated?
+
+4.7 out of 5 on Google, from 14 reviews, as of December 2026.

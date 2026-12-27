@@ -1,0 +1,38 @@
+# Auto Interiors of Tulsa
+
+> Upholstery shop in Tulsa, Oklahoma. Phone (918) 622-3856. Rated 4.8 out of 5 on Google from 12 reviews (December 2026).
+
+This is a sample website design, not the official website of Auto Interiors of Tulsa. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Auto Interiors of Tulsa
+- Type: Upholstery shop
+- Address: 10004 E 47th Pl, Tulsa, OK
+- Phone: (918) 622-3856
+- Services: Seats; Headliners; Door panels; Carpet and trim
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Auto Interiors of Tulsa do?
+
+Auto Interiors of Tulsa is an upholstery shop in Tulsa, Oklahoma. Services: seats; headliners; door panels; carpet and trim.
+
+### Where is Auto Interiors of Tulsa?
+
+10004 E 47th Pl, Tulsa, OK.
+
+### How do I get a quote from Auto Interiors of Tulsa?
+
+Call (918) 622-3856. Say what you need and where, and ask for a price.
+
+### How is Auto Interiors of Tulsa rated?
+
+4.8 out of 5 on Google, from 12 reviews, as of December 2026.

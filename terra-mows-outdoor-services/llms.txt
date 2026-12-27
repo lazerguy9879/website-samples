@@ -1,0 +1,38 @@
+# Terra Mows Outdoor Services
+
+> Lawn care and landscaping company in Broken Arrow, Oklahoma. Phone (918) 888-4669. Rated 4.9 out of 5 on Google from 8 reviews (December 2026).
+
+This is a sample website design, not the official website of Terra Mows Outdoor Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Terra Mows Outdoor Services
+- Type: Lawn care and landscaping company
+- Address: 4129 S Birch Ave, Broken Arrow, OK
+- Phone: (918) 888-4669
+- Services: Weekly mowing; Edging and trimming; Beds and mulch; Seasonal clean-ups
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Terra Mows Outdoor Services do?
+
+Terra Mows Outdoor Services is a lawn care and landscaping company in Broken Arrow, Oklahoma. Services: weekly mowing; edging and trimming; beds and mulch; seasonal clean-ups.
+
+### Where is Terra Mows Outdoor Services?
+
+4129 S Birch Ave, Broken Arrow, OK.
+
+### How do I get a quote from Terra Mows Outdoor Services?
+
+Call (918) 888-4669. Say what you need and where, and ask for a price.
+
+### How is Terra Mows Outdoor Services rated?
+
+4.9 out of 5 on Google, from 8 reviews, as of December 2026.

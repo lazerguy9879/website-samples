@@ -1,0 +1,38 @@
+# Holiday Automotive
+
+> Auto repair shop in Tulsa, Oklahoma. Phone (918) 610-8998. Rated 4.9 out of 5 on Google from 55 reviews (December 2026).
+
+This is a sample website design, not the official website of Holiday Automotive. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Holiday Automotive
+- Type: Auto repair shop
+- Address: 5151 S 94th E Ave, Tulsa, OK
+- Phone: (918) 610-8998
+- Services: Brakes; Diagnostics; Engine repair; Routine maintenance
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Holiday Automotive do?
+
+Holiday Automotive is an auto repair shop in Tulsa, Oklahoma. Services: brakes; diagnostics; engine repair; routine maintenance.
+
+### Where is Holiday Automotive?
+
+5151 S 94th E Ave, Tulsa, OK.
+
+### How do I get a quote from Holiday Automotive?
+
+Call (918) 610-8998. Say what you need and where, and ask for a price.
+
+### How is Holiday Automotive rated?
+
+4.9 out of 5 on Google, from 55 reviews, as of December 2026.

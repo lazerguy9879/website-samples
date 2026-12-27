@@ -1,0 +1,38 @@
+# Ohana Plumbing and Drain Services
+
+> Plumbing company in Tulsa, Oklahoma. Phone (918) 629-3066. Rated 5.0 out of 5 on Google from 20 reviews (December 2026).
+
+This is a sample website design, not the official website of Ohana Plumbing and Drain Services. The services listed are typical for the trade and have not been confirmed by the owner.
+
+## Key facts
+
+- Name: Ohana Plumbing and Drain Services
+- Type: Plumbing company
+- Address: 5635 S Mingo Rd Ste R, Tulsa, OK
+- Phone: (918) 629-3066
+- Services: Leaks and repairs; Drain clearing; Water heaters; Fixtures and fittings
+
+## Pages
+
+- [Services](index.html#services): What the business does
+- [Reviews](index.html#reviews): Google rating and a link to the reviews
+- [Common questions](index.html#questions): Location, quotes and rating
+- [Quote](index.html#quote): Phone number and quote request form
+
+## Questions and answers
+
+### What does Ohana Plumbing and Drain Services do?
+
+Ohana Plumbing and Drain Services is a plumbing company in Tulsa, Oklahoma. Services: leaks and repairs; drain clearing; water heaters; fixtures and fittings.
+
+### Where is Ohana Plumbing and Drain Services?
+
+5635 S Mingo Rd Ste R, Tulsa, OK.
+
+### How do I get a quote from Ohana Plumbing and Drain Services?
+
+Call (918) 629-3066. Say what you need and where, and ask for a price.
+
+### How is Ohana Plumbing and Drain Services rated?
+
+5.0 out of 5 on Google, from 20 reviews, as of December 2026.
